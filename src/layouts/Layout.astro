@@ -129,6 +129,36 @@ const currentPath = Astro.url.pathname;
 
     <Footer />
 
+    <!-- Toggle Accessibilità -->
+    <button
+      id="a11y-btn"
+      class="a11y-btn"
+      type="button"
+      aria-label="Opzioni di accessibilità"
+      aria-expanded="false"
+      aria-controls="a11y-panel"
+      title="Accessibilità"
+    >
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <circle cx="12" cy="4" r="2" />
+        <path d="M12 7.5c-3.6 0-6.8.9-6.8.9l.5 2s2.3-.6 4.6-.8V13l-2.8 6.8h2.4l2.1-5 2.1 5h2.4L13.7 13V9.6c2.3.2 4.6.8 4.6.8l.5-2s-3.2-.9-6.8-.9z" />
+      </svg>
+    </button>
+
+    <div id="a11y-panel" class="a11y-panel hidden" role="dialog" aria-label="Strumenti di accessibilità">
+      <div class="a11y-panel-head">
+        <span>Accessibilità</span>
+        <button id="a11y-close" type="button" class="a11y-close" aria-label="Chiudi pannello accessibilità">&times;</button>
+      </div>
+      <div class="a11y-actions">
+        <button id="a11y-font-inc" type="button" class="a11y-action">A+ Aumenta dimensione testo</button>
+        <button id="a11y-font-dec" type="button" class="a11y-action">A- Riduci dimensione testo</button>
+        <button id="a11y-contrast" type="button" class="a11y-action" aria-pressed="false">Alto contrasto</button>
+        <button id="a11y-links" type="button" class="a11y-action" aria-pressed="false">Evidenzia tutti i link</button>
+        <button id="a11y-reset" type="button" class="a11y-action a11y-reset">Ripristina predefiniti</button>
+      </div>
+    </div>
+
     <!-- Cookie Banner -->
     <div id="cookie-banner" class="cookie-banner hidden" role="dialog" aria-label="Preferenze cookie">
       <div class="container cookie-inner">
@@ -194,6 +224,79 @@ const currentPath = Astro.url.pathname;
 
       cookieAccept?.addEventListener('click', () => closeCookie('accepted'));
       cookieReject?.addEventListener('click', () => closeCookie('rejected'));
+      document.getElementById('cookie-reopen')?.addEventListener('click', () => {
+        cookieBanner?.classList.remove('hidden');
+      });
+
+      // Toggle Accessibilità
+      const a11yBtn = document.getElementById('a11y-btn');
+      const a11yPanel = document.getElementById('a11y-panel');
+      const a11yClose = document.getElementById('a11y-close');
+      const a11yContrast = document.getElementById('a11y-contrast');
+      const a11yLinks = document.getElementById('a11y-links');
+
+      let fontScale = 100;
+      try {
+        const savedScale = Number(localStorage.getItem('a11y-scale'));
+        if (savedScale >= 85 && savedScale <= 130) {
+          fontScale = savedScale;
+          document.documentElement.style.fontSize = `${fontScale}%`;
+        }
+        if (localStorage.getItem('a11y-contrast') === '1') {
+          document.documentElement.classList.add('a11y-contrast');
+          a11yContrast?.setAttribute('aria-pressed', 'true');
+        }
+        if (localStorage.getItem('a11y-links') === '1') {
+          document.documentElement.classList.add('a11y-links');
+          a11yLinks?.setAttribute('aria-pressed', 'true');
+        }
+      } catch (e) {}
+
+      function toggleA11y(open?: boolean) {
+        if (!a11yPanel || !a11yBtn) return;
+        const willOpen = open !== undefined ? open : a11yPanel.classList.contains('hidden');
+        a11yPanel.classList.toggle('hidden', !willOpen);
+        a11yBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      }
+
+      a11yBtn?.addEventListener('click', () => toggleA11y());
+      a11yClose?.addEventListener('click', () => toggleA11y(false));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') toggleA11y(false);
+      });
+
+      document.getElementById('a11y-font-inc')?.addEventListener('click', () => {
+        fontScale = Math.min(130, fontScale + 10);
+        document.documentElement.style.fontSize = `${fontScale}%`;
+        try { localStorage.setItem('a11y-scale', String(fontScale)); } catch (e) {}
+      });
+      document.getElementById('a11y-font-dec')?.addEventListener('click', () => {
+        fontScale = Math.max(85, fontScale - 10);
+        document.documentElement.style.fontSize = `${fontScale}%`;
+        try { localStorage.setItem('a11y-scale', String(fontScale)); } catch (e) {}
+      });
+      a11yContrast?.addEventListener('click', () => {
+        const active = document.documentElement.classList.toggle('a11y-contrast');
+        a11yContrast.setAttribute('aria-pressed', active ? 'true' : 'false');
+        try { localStorage.setItem('a11y-contrast', active ? '1' : '0'); } catch (e) {}
+      });
+      a11yLinks?.addEventListener('click', () => {
+        const active = document.documentElement.classList.toggle('a11y-links');
+        a11yLinks.setAttribute('aria-pressed', active ? 'true' : 'false');
+        try { localStorage.setItem('a11y-links', active ? '1' : '0'); } catch (e) {}
+      });
+      document.getElementById('a11y-reset')?.addEventListener('click', () => {
+        fontScale = 100;
+        document.documentElement.style.fontSize = '';
+        document.documentElement.classList.remove('a11y-contrast', 'a11y-links');
+        a11yContrast?.setAttribute('aria-pressed', 'false');
+        a11yLinks?.setAttribute('aria-pressed', 'false');
+        try {
+          localStorage.removeItem('a11y-scale');
+          localStorage.removeItem('a11y-contrast');
+          localStorage.removeItem('a11y-links');
+        } catch (e) {}
+      });
     </script>
   </body>
 </html>

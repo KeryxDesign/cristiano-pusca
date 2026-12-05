@@ -1286,3 +1286,129 @@ h3 {
     gap: 14px;
   }
 }
+
+/* Footer legal links & Preferenze cookie */
+.footer-legal-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-cookie-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #FFFFFF;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.footer-cookie-btn:hover {
+  opacity: 0.85;
+}
+
+/* Toggle Accessibilità */
+.a11y-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 90;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--forest);
+  color: #FFFFFF;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(8, 25, 44, 0.25);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.a11y-btn:hover {
+  background: var(--emerald);
+  transform: translateY(-2px);
+}
+.a11y-btn:focus-visible {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 2px;
+}
+
+.a11y-panel {
+  position: fixed;
+  bottom: 76px;
+  left: 20px;
+  z-index: 95;
+  width: 280px;
+  background: var(--white);
+  color: var(--ink);
+  padding: 18px;
+  box-shadow: 0 14px 36px rgba(8, 25, 44, 0.22);
+}
+.a11y-panel.hidden {
+  display: none;
+}
+.a11y-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--forest);
+}
+.a11y-close {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.a11y-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.a11y-action {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  background: var(--paper);
+  color: var(--ink);
+  border: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.a11y-action:hover,
+.a11y-action[aria-pressed="true"] {
+  background: var(--forest);
+  color: #FFFFFF;
+}
+.a11y-reset {
+  background: transparent;
+  color: var(--emerald);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-left: 4px;
+}
+.a11y-reset:hover {
+  background: transparent;
+  color: var(--terracotta);
+}
+
+/* Modalità Alto Contrasto e Link Evidenziati */
+html.a11y-contrast {
+  filter: contrast(1.22);
+}
+html.a11y-links a {
+  text-decoration: underline !important;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
