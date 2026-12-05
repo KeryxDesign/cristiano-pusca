@@ -53,7 +53,7 @@ export const GET: APIRoute = async ({ props }) => {
 			display: 'flex',
 			flexDirection: 'row',
 			alignItems: 'center',
-			backgroundColor: '#0F3D2E',
+			backgroundColor: '#0D253F',
 			padding: '64px 76px',
 			fontFamily: 'Lexend',
 		},

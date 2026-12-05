@@ -1,13 +1,13 @@
 @import "tailwindcss" source("../../src");
 
 :root {
-  --forest: #0F3D2E;
-  --forest-deep: #09291F;
-  --emerald: #156149;
+  --forest: #0D253F;
+  --forest-deep: #08192C;
+  --emerald: #16476E;
   --terracotta: #C2512F;
   --paper: #F5EFE6;
   --white: #FFFFFF;
-  --ink: #16231D;
+  --ink: #131D29;
 }
 
 *, *::before, *::after {
