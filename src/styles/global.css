@@ -367,27 +367,28 @@ h3 {
 /* Barra stampa */
 .press-bar {
   background: var(--white);
-  padding: 28px 0;
+  padding: 36px 0;
 }
 
 .press-logos {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px 40px;
+  justify-content: center;
+  gap: 28px 46px;
 }
 
 .press-logos img {
-  height: 26px;
+  height: 36px;
   width: auto;
+  max-width: 170px;
   object-fit: contain;
   filter: grayscale(100%) contrast(1.15);
-  opacity: 0.84;
+  opacity: 0.88;
 }
 
 .press-logos img.logo-tall {
-  height: 32px;
+  height: 44px;
 }
 
 /* Sezione Problemi (Home) */
