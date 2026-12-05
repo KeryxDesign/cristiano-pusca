@@ -1,4 +1,4 @@
-# cristianopusca.com — Apache rewrite rules
+# cristianopusca.com - Apache rewrite rules
 # Hostinger shared hosting supports .htaccess
 
 # Force HTTPS
@@ -6,21 +6,25 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# ───────────────────────────────────────────────
-# 301 redirects: dismissione assessment 747 → Chi Tiene il Gioco (490)
-# Le mail Mailchimp inviate in passato continuano a funzionare via redirect.
-# RedirectMatch con regex anchor $ per matchare SOLO le URL esatte
-# (così /pda/cristiano-hero.jpg e altri asset sotto /pda/ NON vengono toccati).
-# Ordine: prima le URL più specifiche (i figli), poi i genitori.
-# ───────────────────────────────────────────────
+# 301 redirects: pagine dismesse nel restyling 2026-12
+# RedirectMatch con regex anchor $ per matchare SOLO le URL esatte.
+# Ordine: prima le URL piu' specifiche (i figli), poi i genitori.
 
-# Galleria esempio report: vecchi path → nuovo URL pulito /esempio-report
-RedirectMatch 301 ^/assessment-comportamentale/esempio/?$ /esempio-report
-RedirectMatch 301 ^/pda/report-esempio/?$ /esempio-report
+# Vecchio esempio report e PDA
+RedirectMatch 301 ^/assessment-comportamentale/esempio/?$ /metodo-bedo
+RedirectMatch 301 ^/pda/report-esempio/?$ /metodo-bedo
+RedirectMatch 301 ^/pda/esempio-ruolo/?$ /metodo-bedo
+RedirectMatch 301 ^/esempio-report/?$ /metodo-bedo
+RedirectMatch 301 ^/assessment-comportamentale/?$ /metodo-bedo
+RedirectMatch 301 ^/pda/?$ /metodo-bedo
 
-# Sales page 747 dismessa → primo passo a 490
-RedirectMatch 301 ^/assessment-comportamentale/?$ /chi-tiene-il-gioco
-RedirectMatch 301 ^/pda/?$ /chi-tiene-il-gioco
+# Vecchie pagine offerta, quiz, lead magnet e demo
+RedirectMatch 301 ^/chi-tiene-il-gioco/?$ /metodo-bedo
+RedirectMatch 301 ^/pacchetti/?$ /metodo-bedo
+RedirectMatch 301 ^/scanner/?$ /contatti
+RedirectMatch 301 ^/test-due-settimane/?$ /metodo-bedo
+RedirectMatch 301 ^/guida/?$ /metodo-bedo
+RedirectMatch 301 ^/proposta-home/?$ /
 
 # Standard caching headers per asset statici
 <IfModule mod_expires.c>

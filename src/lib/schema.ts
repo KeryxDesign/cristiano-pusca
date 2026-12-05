@@ -1,7 +1,5 @@
 // Single source of truth per il grafo identità JSON-LD del sito.
 // Person (Cristiano Pusca) + Organization (BPDA) + Book + WebSite, collegati per @id.
-// Importato da Layout.astro (site-wide) e da guida.astro (che ha un <head> proprio, fuori dal Layout).
-// Dati verificati (fonte: public/llms.txt). PEC e logo omessi di proposito (vedi note HAWK).
 export const identityGraph = {
 	'@context': 'https://schema.org',
 	'@graph': [
@@ -13,15 +11,15 @@ export const identityGraph = {
 			image: 'https://cristianopusca.com/cristiano-pusca.jpg',
 			jobTitle: 'Analista comportamentale certificato',
 			description:
-				'Analista comportamentale certificato e studioso di neuroscienze cognitive, con oltre 35 anni di esperienza nelle vendite. Ideatore del metodo BEDo (Being, Doing).',
+				'Analista comportamentale certificato e consulente aziendale per PMI, sul campo nelle vendite dal 1988. Ideatore del Metodo BEDo (Being, Doing).',
 			worksFor: { '@id': 'https://cristianopusca.com/#bpda' },
 			founder: { '@id': 'https://cristianopusca.com/#bpda' },
 			knowsAbout: [
 				'Analisi comportamentale',
-				'Reti vendita',
-				'Neuroscienze cognitive',
 				'Assessment PDA',
-				'Formazione commerciale',
+				'Metodo BEDo',
+				'Reti vendita B2B',
+				'Organizzazione team PMI',
 			],
 			sameAs: ['https://www.linkedin.com/in/cristianopusca/'],
 		},
@@ -33,7 +31,7 @@ export const identityGraph = {
 			founder: { '@id': 'https://cristianopusca.com/#cristiano-pusca' },
 			vatID: 'IT04993860263',
 			taxID: '04993860263',
-			email: 'cristiano@cristianopusca.it',
+			email: 'cristiano@be-do.it',
 			telephone: '+393408217120',
 			address: {
 				'@type': 'PostalAddress',
@@ -46,7 +44,7 @@ export const identityGraph = {
 			contactPoint: {
 				'@type': 'ContactPoint',
 				telephone: '+393408217120',
-				email: 'cristiano@cristianopusca.it',
+				email: 'cristiano@be-do.it',
 				contactType: 'sales',
 				areaServed: 'IT',
 				availableLanguage: 'Italian',

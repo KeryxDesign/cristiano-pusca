@@ -7,9 +7,9 @@ order: 7
 cover: "/img/pusca-0046.webp"
 ogImage: "/img/cristiano-cta.webp"
 ctaHook: "C'è un modo perché la squadra tiri anche quando ti fermi tu."
-ctaHref: "/guida"
-ctaLabel: "Scarica la guida gratis"
-ctaLead: "L'ho messo in una guida gratuita: il metodo per intero, i numeri di chi l'ha già applicato e le prime mosse da fare da solo, senza consulenti tra i piedi. La leggi con calma, dal telefono."
+ctaHref: "/contatti"
+ctaLabel: "Parla con Cristiano"
+ctaLead: "Scrivimi o chiamami direttamente: capiamo insieme, senza impegno, come applicare il Metodo BEDo e l'assessment PDA nella tua azienda."
 ---
 
 ## "Chi fa da sé fa per tre."
@@ -75,8 +75,8 @@ Alla fine di quelle settimane i suoi lo guardavano in un altro modo. Avevano ric
 Di quanto siano salite in cifra non ti riempio la pagina, perché i conti veri li faccio sul tuo caso, non su quello di un altro. Quello che conta è che **la squadra che prima si fermava, adesso cammina da sola.**
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/guida">Scarica la guida gratis &rarr;</a>
-<p>Il metodo che c'è sotto questo caso l'ho scritto tutto in una guida: «dal Management all'Engagement». Dentro trovi come si fa, i numeri di chi l'ha già applicato e cinque cose da fare da domani mattina. La scarichi gratis, con nome e mail.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Quanto ti costa un capo che fa tutto da sé.

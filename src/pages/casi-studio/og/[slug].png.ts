@@ -53,7 +53,7 @@ export const GET: APIRoute = async ({ props }) => {
 			display: 'flex',
 			flexDirection: 'row',
 			alignItems: 'center',
-			backgroundColor: '#0c1220',
+			backgroundColor: '#0F3D2E',
 			padding: '64px 76px',
 			fontFamily: 'Lexend',
 		},
@@ -68,7 +68,7 @@ export const GET: APIRoute = async ({ props }) => {
 					borderRadius: 220,
 					overflow: 'hidden',
 					flexShrink: 0,
-					border: '8px solid #0ea5e9',
+					border: '8px solid #C2512F',
 				},
 				[
 					{
@@ -89,20 +89,20 @@ export const GET: APIRoute = async ({ props }) => {
 				[
 					el(
 						'div',
-						{ display: 'flex', color: '#38bdf8', fontSize: 26, fontWeight: 600, letterSpacing: 3, marginBottom: 22 },
+						{ display: 'flex', color: '#FFFFFF', fontSize: 24, fontWeight: 600, letterSpacing: 3, marginBottom: 22 },
 						String(kicker).toUpperCase(),
 					),
 					el(
 						'div',
-						{ display: 'flex', color: '#ffffff', fontSize: titleSize, fontWeight: 700, lineHeight: 1.12, letterSpacing: -1 },
+						{ display: 'flex', color: '#FFFFFF', fontSize: titleSize, fontWeight: 700, lineHeight: 1.12, letterSpacing: -1 },
 						title,
 					),
 					el(
 						'div',
 						{ display: 'flex', alignItems: 'center', marginTop: 40 },
 						[
-							el('div', { display: 'flex', width: 44, height: 4, backgroundColor: '#0ea5e9', borderRadius: 2, marginRight: 18 }, ' '),
-							el('div', { display: 'flex', color: '#94a3b8', fontSize: 26, fontWeight: 400 }, 'cristianopusca.com'),
+							el('div', { display: 'flex', width: 44, height: 4, backgroundColor: '#C2512F', borderRadius: 2, marginRight: 18 }, ' '),
+							el('div', { display: 'flex', color: '#FFFFFF', fontSize: 26, fontWeight: 400 }, 'cristianopusca.com'),
 						],
 					),
 				],

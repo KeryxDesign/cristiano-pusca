@@ -7,9 +7,9 @@ order: 5
 cover: "/img/pusca-0125.webp"
 ogImage: "/img/cristiano-cta.webp"
 ctaHook: "C'è un modo perché la squadra tiri anche quando ti fermi tu."
-ctaHref: "/guida"
-ctaLabel: "Scarica la guida gratis"
-ctaLead: "L'ho messo in una guida gratuita: il metodo per intero, i numeri di chi l'ha già applicato e le prime mosse da fare da solo, senza consulenti tra i piedi. La leggi con calma, dal telefono."
+ctaHref: "/contatti"
+ctaLabel: "Parla con Cristiano"
+ctaLead: "Scrivimi o chiamami direttamente: capiamo insieme, senza impegno, come applicare il Metodo BEDo e l'assessment PDA nella tua azienda."
 ---
 
 ## Fatturava dodici milioni. E la marginalità non tornava.
@@ -53,8 +53,8 @@ La svolta in Nicola è stata piccola e enorme insieme.
 In diciotto settimane l'ufficio preventivazione è cambiato: <span class="caso-num">-30% di tempo sprecato e +20% di produttività per ogni operatore</span>. Le stesse persone, lo stesso ufficio, lo stesso mercato là fuori. È cambiata la domanda che il loro responsabile si faceva. E una domanda diversa ha prodotto azioni diverse, e quindi risultati diversi.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/guida">Scarica la guida gratis &rarr;</a>
-<p>Il metodo che c'è sotto questo caso l'ho scritto tutto in una guida: «dal Management all'Engagement». Dentro trovi come si fa, i numeri di chi l'ha già applicato e cinque cose da fare da domani mattina. La scarichi gratis, con nome e mail.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Il metro con cui giudichi la tua gente decide quanto rende.

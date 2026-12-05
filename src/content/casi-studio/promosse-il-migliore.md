@@ -7,9 +7,9 @@ order: 6
 cover: "/img/pusca-0155.webp"
 ogImage: "/img/cristiano-cta.webp"
 ctaHook: "C'è un modo perché la squadra tiri anche quando ti fermi tu."
-ctaHref: "/guida"
-ctaLabel: "Scarica la guida gratis"
-ctaLead: "L'ho messo in una guida gratuita: il metodo per intero, i numeri di chi l'ha già applicato e le prime mosse da fare da solo, senza consulenti tra i piedi. La leggi con calma, dal telefono."
+ctaHref: "/contatti"
+ctaLabel: "Parla con Cristiano"
+ctaLead: "Scrivimi o chiamami direttamente: capiamo insieme, senza impegno, come applicare il Metodo BEDo e l'assessment PDA nella tua azienda."
 ---
 
 ## Aveva l'operaio migliore. Così l'ha messo a capo degli altri.
@@ -67,8 +67,8 @@ Infine ho lavorato con tutto il gruppo. Profili condivisi, motivazioni messe sul
 Dopo il lavoro individuale e quello di gruppo, i risultati c'erano ed erano ottimi. In <span class="caso-num">nove settimane</span> il reparto aveva ripagato per intero quello che Michele ci aveva investito, e aveva gettato le basi per crescere ancora.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/guida">Scarica la guida gratis &rarr;</a>
-<p>Il metodo che c'è sotto questo caso l'ho scritto tutto in una guida: «dal Management all'Engagement». Dentro trovi come si fa, i numeri di chi l'ha già applicato e cinque cose da fare da domani mattina. La scarichi gratis, con nome e mail.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Il più bravo a fare non è per forza il più bravo a far fare.

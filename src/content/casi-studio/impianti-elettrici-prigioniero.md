@@ -62,8 +62,8 @@ E con meno sconti di quanti ne facesse il titolare, <span class="caso-num">+10% 
 Più vendite e ordini più sani, a parità di tutto il resto. E un titolare che ha ricominciato a fare il titolare.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/scanner">Misura la rete vendita &rarr;</a>
-<p>Se sei tu il venditore migliore della tua azienda, il test ti dà un numero. Dieci domande, tre minuti, un valore in euro: quanto ti costa la rete così com'è oggi.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Sei tu il collo di bottiglia, ed è la cosa più difficile da vedere.

@@ -13,282 +13,187 @@ interface Props {
 }
 
 const {
-  title = 'Cristiano Pusca — Perché i risultati della formazione vendita durano quanto un weekend?',
-  description = 'Da oltre 35 anni lavoro con le persone dentro le aziende. Non insegno tecniche di vendita. Lavoro su quello che viene prima: l\'essere. Metodo BEDo.',
+  title = 'Cristiano Pusca · Metodo BEDo e Assessment PDA per PMI',
+  description = 'Prima di formare le persone, misurale. Con il Metodo BEDo e l\'assessment PDA misuri i comportamenti reali prima di toccare ruoli, deleghe o vendite.',
   noindex = false,
   image = '/cristiano-pusca.jpg',
 } = Astro.props;
 
-// og:image assoluto (richiesto dagli scraper social)
 const ogImage = new URL(image, Astro.site ?? Astro.url).href;
+const currentPath = Astro.url.pathname;
 ---
 
+<!DOCTYPE html>
 <html lang="it">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="description" content={description} />
-		{noindex && <meta name="robots" content="noindex,nofollow" />}
-		<meta name="generator" content={Astro.generator} />
-		<meta property="og:title" content={title} />
-		<meta property="og:description" content={description} />
-		<meta property="og:image" content={ogImage} />
-		<meta property="og:image:width" content="1200" />
-		<meta property="og:image:height" content="630" />
-		<meta property="og:type" content="website" />
-		<meta name="twitter:card" content="summary_large_image" />
-		<meta name="twitter:title" content={title} />
-		<meta name="twitter:description" content={description} />
-		<meta name="twitter:image" content={ogImage} />
-		<link rel="canonical" href={`https://cristianopusca.com${Astro.url.pathname}`} />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-		<title>{title}</title>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex,nofollow" />}
+    <meta name="generator" content={Astro.generator} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="canonical" href={`https://cristianopusca.com${currentPath}`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>{title}</title>
 
-		<!-- Structured data: grafo identità Person + Organization + Book + WebSite -->
-		<Schema schema={identityGraph} />
+    <Schema schema={identityGraph} />
 
-		<!-- Google tag (gtag.js) con Consent Mode v2 -->
-		<script is:inline>
-			window.dataLayer = window.dataLayer || [];
-			function gtag(){dataLayer.push(arguments);}
-			// Default: tutto NEGATO finche' utente non accetta
-			gtag('consent', 'default', {
-				'ad_storage': 'denied',
-				'ad_user_data': 'denied',
-				'ad_personalization': 'denied',
-				'analytics_storage': 'denied',
-				'functionality_storage': 'granted',
-				'security_storage': 'granted',
-				'wait_for_update': 500
-			});
-			// Se l'utente ha gia' accettato in passato, ripristina il consenso
-			try {
-				if (localStorage.getItem('cookie-consent') === 'accepted') {
-					gtag('consent', 'update', {
-						'analytics_storage': 'granted'
-					});
-				}
-			} catch(e) {}
-			gtag('js', new Date());
-			gtag('config', 'G-K4HYZQSY1T', { 'anonymize_ip': true });
-		</script>
-		<script async src="https://www.googletagmanager.com/gtag/js?id=G-K4HYZQSY1T"></script>
-		<Plausible />
-	</head>
-	<body class="bg-dark min-h-screen">
-		<!-- HEADER -->
-		<header class="fixed top-0 left-0 right-0 z-[60] bg-dark/90 backdrop-blur-xl border-b border-white/5">
-			<nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-				<a href="/" class="font-heading font-bold text-xl tracking-tight">
-					<span class="text-sky-light">Cristiano</span><span class="text-white"> Pusca</span>
-				</a>
-				<!-- Desktop nav -->
-				<div class="hidden md:flex items-center gap-7">
-					<!-- Dropdown Metodo -->
-					<div class="relative group">
-						<button type="button" class="text-gray-400 text-sm font-heading font-medium hover:text-white group-hover:text-white transition-colors inline-flex items-center gap-1 cursor-pointer">
-							Metodo
-							<svg class="w-3 h-3 opacity-60 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-						</button>
-						<div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block z-[70]">
-							<div class="bg-dark-card/95 backdrop-blur-xl border border-white/10 rounded-xl py-2 min-w-[200px] shadow-2xl shadow-black/40">
-								<a href="/metodo-bedo" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Metodo BEDo</a>
-								<a href="/casi-studio" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Casi studio</a>
-							</div>
-						</div>
-					</div>
-					<!-- Dropdown Cristiano -->
-					<div class="relative group">
-						<button type="button" class="text-gray-400 text-sm font-heading font-medium hover:text-white group-hover:text-white transition-colors inline-flex items-center gap-1 cursor-pointer">
-							Cristiano
-							<svg class="w-3 h-3 opacity-60 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-						</button>
-						<div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block z-[70]">
-							<div class="bg-dark-card/95 backdrop-blur-xl border border-white/10 rounded-xl py-2 min-w-[200px] shadow-2xl shadow-black/40">
-								<a href="/chi-sono" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Chi sono</a>
-								<a href="/libri" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Libri</a>
-								<a href="/press" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Dicono di me</a>
-							</div>
-						</div>
-					</div>
-					<!-- Dropdown Servizi -->
-						<div class="relative group">
-							<button type="button" class="text-gray-400 text-sm font-heading font-medium hover:text-white group-hover:text-white transition-colors inline-flex items-center gap-1 cursor-pointer">
-								Servizi
-								<svg class="w-3 h-3 opacity-60 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-							</button>
-							<div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 hidden group-hover:block group-focus-within:block z-[70]">
-								<div class="bg-dark-card/95 backdrop-blur-xl border border-white/10 rounded-xl py-2 min-w-[240px] shadow-2xl shadow-black/40">
-									<a href="/chi-tiene-il-gioco" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Chi Tiene il Gioco · il primo passo</a>
-									<a href="/pacchetti" class="block px-4 py-2.5 text-gray-300 text-sm font-heading hover:text-white hover:bg-white/5 transition-colors">Il percorso completo</a>
-								</div>
-							</div>
-						</div>
-					<a href="/contatti" class="text-gray-400 text-sm font-heading font-medium hover:text-white transition-colors">Contatti</a>
-					<a href="/scanner" class="btn-quiz !text-sm !py-2.5 !px-5">
-						Misura la rete vendita
-					</a>
-				</div>
-				<!-- Mobile hamburger -->
-				<button id="mobile-menu-btn" class="md:hidden text-white p-2" aria-label="Menu">
-					<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-						<path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-					</svg>
-				</button>
-			</nav>
-			<!-- Mobile menu -->
-			<div id="mobile-menu" class="hidden md:hidden border-t border-white/5 bg-dark/95 backdrop-blur-xl">
-				<div class="px-6 py-4 flex flex-col gap-1">
-					<p class="text-gray-500 text-xs font-heading font-semibold uppercase tracking-wider mt-1 mb-1">Metodo</p>
-					<a href="/metodo-bedo" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Metodo BEDo</a>
-					<a href="/casi-studio" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Casi studio</a>
-					<p class="text-gray-500 text-xs font-heading font-semibold uppercase tracking-wider mt-3 mb-1">Cristiano</p>
-					<a href="/chi-sono" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Chi sono</a>
-					<a href="/libri" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Libri</a>
-					<a href="/press" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Dicono di me</a>
-					<p class="text-gray-500 text-xs font-heading font-semibold uppercase tracking-wider mt-3 mb-1">Servizi</p>
-					<a href="/chi-tiene-il-gioco" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Chi Tiene il Gioco · il primo passo</a>
-					<a href="/pacchetti" class="text-gray-300 font-heading py-1.5 pl-3 hover:text-white transition-colors">Il percorso completo</a>
-					<a href="/contatti" class="text-gray-300 font-heading py-1.5 hover:text-white transition-colors">Contatti</a>
-					<a href="/scanner" class="btn-quiz text-center !text-sm !py-2.5 mt-3">Misura la rete vendita</a>
-				</div>
-			</div>
-		</header>
+    <!-- Google tag (gtag.js) con Consent Mode v2 -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied',
+        'functionality_storage': 'granted',
+        'security_storage': 'granted',
+        'wait_for_update': 500
+      });
+      try {
+        if (localStorage.getItem('cookie-consent') === 'accepted') {
+          gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        }
+      } catch(e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-K4HYZQSY1T', { 'anonymize_ip': true });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4HYZQSY1T"></script>
+    <Plausible />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/">Cristiano Pusca · <em>Metodo BEDo</em></a>
 
-		<main>
-			<slot />
-		</main>
+        <nav class="nav-links" aria-label="Navigazione principale">
+          <a href="/metodo-bedo" aria-current={currentPath.startsWith('/metodo-bedo') ? 'page' : undefined}>Metodo BEDo</a>
+          <a href="/casi-studio" aria-current={currentPath.startsWith('/casi-studio') ? 'page' : undefined}>Casi studio</a>
+          <a href="/chi-sono" aria-current={currentPath.startsWith('/chi-sono') ? 'page' : undefined}>Chi sono</a>
+          <a href="/press" aria-current={currentPath.startsWith('/press') || currentPath.startsWith('/libri') ? 'page' : undefined}>Libri e Press</a>
+        </nav>
 
-		<Footer />
+        <div class="header-actions">
+          <a class="btn btn-terracotta btn-sm header-cta-desktop" href="/contatti">Contatti</a>
+          <button
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            type="button"
+            aria-label="Apri menu di navigazione"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg id="hamburger-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+            <svg id="close-icon" style="display:none;" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
 
-		<!-- Cookie Banner -->
-		<div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-[70] bg-dark/95 backdrop-blur-xl border-t border-white/10 p-4 md:p-5 hidden">
-			<div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center gap-4">
-				<p class="text-gray-300 text-sm leading-relaxed flex-1">
-					Questo sito usa cookie tecnici per funzionare e cookie analitici (Google Analytics) per misurare l'audience in forma anonimizzata. Puoi accettarli o rifiutarli. I cookie tecnici restano attivi in ogni caso.
-					<a href="/privacy" class="text-sky-light underline hover:text-white ml-1">Privacy Policy</a>
-				</p>
-				<div class="flex gap-3 shrink-0">
-					<button id="cookie-reject" class="px-4 py-2 rounded-lg border border-white/20 text-gray-300 text-sm font-heading font-medium hover:bg-white/5 transition-colors">
-						Rifiuta analytics
-					</button>
-					<button id="cookie-accept" class="px-4 py-2 rounded-lg bg-sky text-white text-sm font-heading font-semibold hover:bg-sky-light transition-colors">
-						Accetta tutti
-					</button>
-				</div>
-			</div>
-		</div>
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="container">
+          <nav class="mobile-nav-list" aria-label="Navigazione mobile">
+            <a href="/metodo-bedo">Metodo BEDo</a>
+            <a href="/casi-studio">Casi studio</a>
+            <a href="/chi-sono">Chi sono</a>
+            <a href="/libri">Libri</a>
+            <a href="/press">Press e testimonianze</a>
+            <a class="btn btn-terracotta" href="/contatti">Contatti</a>
+          </nav>
+        </div>
+      </div>
+    </header>
 
-		<!-- Icona Accessibilità flottante -->
-		<button id="a11y-btn" class="fixed bottom-20 left-5 z-[65] w-11 h-11 rounded-full bg-white/90 text-gray-700 shadow-md border border-gray-200 flex items-center justify-center hover:bg-white hover:shadow-lg transition-all" aria-label="Opzioni di accessibilità" title="Accessibilità">
-			<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-				<circle cx="12" cy="3.5" r="2" />
-				<path d="M12 7c-3.5 0-6.5 1-6.5 1l.5 2s2.2-.7 4.5-.9V12l-3 7h2.5l2-5 2 5h2.5l-3-7V9.1c2.3.2 4.5.9 4.5.9l.5-2S15.5 7 12 7z" />
-			</svg>
-		</button>
+    <main>
+      <slot />
+    </main>
 
-		<!-- Pannello accessibilità -->
-		<div id="a11y-panel" class="fixed bottom-20 left-5 z-[66] w-72 rounded-2xl bg-white border border-gray-200 shadow-xl p-5 hidden">
-			<div class="flex items-center justify-between mb-4">
-				<h3 class="text-base font-heading font-semibold text-gray-800">Accessibilità</h3>
-				<button id="a11y-close" class="text-gray-400 hover:text-gray-600" aria-label="Chiudi">
-					<svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-				</button>
-			</div>
-			<div class="space-y-3">
-				<button id="a11y-font-increase" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors text-left">
-					<svg class="w-5 h-5 text-sky shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6" /></svg>
-					<span class="text-sm text-gray-700">Aumenta dimensione testo</span>
-				</button>
-				<button id="a11y-font-decrease" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors text-left">
-					<svg class="w-5 h-5 text-sky shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M18 12H6" /></svg>
-					<span class="text-sm text-gray-700">Riduci dimensione testo</span>
-				</button>
-				<button id="a11y-contrast" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors text-left">
-					<svg class="w-5 h-5 text-sky shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0 0a9 9 0 009-9 9 9 0 00-9-9" fill="currentColor" /></svg>
-					<span class="text-sm text-gray-700">Alto contrasto</span>
-				</button>
-				<button id="a11y-reset" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-gray-50 transition-colors text-left">
-					<svg class="w-5 h-5 text-gray-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
-					<span class="text-sm text-gray-700">Ripristina</span>
-				</button>
-			</div>
-		</div>
+    <Footer />
 
-		<script>
-			// Mobile menu
-			const btn = document.getElementById('mobile-menu-btn');
-			const menu = document.getElementById('mobile-menu');
-			const hamburger = document.getElementById('hamburger-icon');
-			const closeIcon = document.getElementById('close-icon');
-			btn?.addEventListener('click', () => {
-				menu?.classList.toggle('hidden');
-				hamburger?.classList.toggle('hidden');
-				closeIcon?.classList.toggle('hidden');
-			});
-			menu?.querySelectorAll('a').forEach(link => {
-				link.addEventListener('click', () => {
-					menu?.classList.add('hidden');
-					hamburger?.classList.remove('hidden');
-					closeIcon?.classList.add('hidden');
-				});
-			});
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden" role="dialog" aria-label="Preferenze cookie">
+      <div class="container cookie-inner">
+        <p>
+          Questo sito usa cookie tecnici necessari al funzionamento e cookie analitici (Google Analytics) per misurare l'audience in forma anonimizzata. Puoi accettarli o rifiutarli.
+          <a href="/privacy">Privacy Policy</a>
+        </p>
+        <div class="cookie-actions">
+          <button id="cookie-reject" type="button" class="btn btn-emerald btn-sm">Rifiuta analytics</button>
+          <button id="cookie-accept" type="button" class="btn btn-terracotta btn-sm">Accetta tutti</button>
+        </div>
+      </div>
+    </div>
 
-			// Cookie banner
-			const cookieBanner = document.getElementById('cookie-banner');
-			const cookieAccept = document.getElementById('cookie-accept');
-			const cookieReject = document.getElementById('cookie-reject');
-			if (!localStorage.getItem('cookie-consent')) {
-				cookieBanner?.classList.remove('hidden');
-			}
-			function closeCookie(value) {
-				localStorage.setItem('cookie-consent', value);
-				cookieBanner?.classList.add('hidden');
-				// Aggiorna Google Consent Mode v2
-				if (typeof gtag === 'function') {
-					gtag('consent', 'update', {
-						'analytics_storage': value === 'accepted' ? 'granted' : 'denied'
-					});
-				}
-			}
-			cookieAccept?.addEventListener('click', () => closeCookie('accepted'));
-			cookieReject?.addEventListener('click', () => closeCookie('rejected'));
+    <script>
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      const hamburger = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-icon');
 
-			// Accessibilità
-			const a11yBtn = document.getElementById('a11y-btn');
-			const a11yPanel = document.getElementById('a11y-panel');
-			const a11yClose = document.getElementById('a11y-close');
-			let fontScale = parseInt(localStorage.getItem('a11y-font-scale') || '0');
-			let highContrast = localStorage.getItem('a11y-contrast') === 'true';
+      btn?.addEventListener('click', () => {
+        const isOpen = menu?.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (hamburger && closeIcon) {
+          hamburger.style.display = isOpen ? 'none' : 'block';
+          closeIcon.style.display = isOpen ? 'block' : 'none';
+        }
+      });
 
-			function applyA11y() {
-				document.documentElement.style.fontSize = (100 + fontScale * 10) + '%';
-				document.documentElement.classList.toggle('high-contrast', highContrast);
-			}
-			applyA11y();
+      menu?.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          menu.classList.remove('is-open');
+          btn?.setAttribute('aria-expanded', 'false');
+          if (hamburger && closeIcon) {
+            hamburger.style.display = 'block';
+            closeIcon.style.display = 'none';
+          }
+        });
+      });
 
-			a11yBtn?.addEventListener('click', () => a11yPanel?.classList.toggle('hidden'));
-			a11yClose?.addEventListener('click', () => a11yPanel?.classList.add('hidden'));
+      const cookieBanner = document.getElementById('cookie-banner');
+      const cookieAccept = document.getElementById('cookie-accept');
+      const cookieReject = document.getElementById('cookie-reject');
 
-			document.getElementById('a11y-font-increase')?.addEventListener('click', () => {
-				if (fontScale < 4) { fontScale++; localStorage.setItem('a11y-font-scale', String(fontScale)); applyA11y(); }
-			});
-			document.getElementById('a11y-font-decrease')?.addEventListener('click', () => {
-				if (fontScale > -2) { fontScale--; localStorage.setItem('a11y-font-scale', String(fontScale)); applyA11y(); }
-			});
-			document.getElementById('a11y-contrast')?.addEventListener('click', () => {
-				highContrast = !highContrast; localStorage.setItem('a11y-contrast', String(highContrast)); applyA11y();
-			});
-			document.getElementById('a11y-reset')?.addEventListener('click', () => {
-				fontScale = 0; highContrast = false;
-				localStorage.removeItem('a11y-font-scale');
-				localStorage.removeItem('a11y-contrast');
-				applyA11y();
-			});
-		</script>
-	</body>
+      try {
+        if (!localStorage.getItem('cookie-consent')) {
+          cookieBanner?.classList.remove('hidden');
+        }
+      } catch (e) {}
+
+      function closeCookie(value: string) {
+        try {
+          localStorage.setItem('cookie-consent', value);
+        } catch (e) {}
+        cookieBanner?.classList.add('hidden');
+        const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+        if (typeof w.gtag === 'function') {
+          w.gtag('consent', 'update', {
+            analytics_storage: value === 'accepted' ? 'granted' : 'denied',
+          });
+        }
+      }
+
+      cookieAccept?.addEventListener('click', () => closeCookie('accepted'));
+      cookieReject?.addEventListener('click', () => closeCookie('rejected'));
+    </script>
+  </body>
 </html>

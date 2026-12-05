@@ -7,9 +7,9 @@ order: 8
 cover: "/img/pusca-0203.webp"
 ogImage: "/img/cristiano-cta.webp"
 ctaHook: "C'è un modo perché la squadra tiri anche quando ti fermi tu."
-ctaHref: "/guida"
-ctaLabel: "Scarica la guida gratis"
-ctaLead: "L'ho messo in una guida gratuita: il metodo per intero, i numeri di chi l'ha già applicato e le prime mosse da fare da solo, senza consulenti tra i piedi. La leggi con calma, dal telefono."
+ctaHref: "/contatti"
+ctaLabel: "Parla con Cristiano"
+ctaLead: "Scrivimi o chiamami direttamente: capiamo insieme, senza impegno, come applicare il Metodo BEDo e l'assessment PDA nella tua azienda."
 ---
 
 ## Era il più bravo del gruppo. Gli hanno affidato cinque persone.
@@ -43,8 +43,8 @@ Ho passato lo stesso metro sul resto del gruppo. Ed è venuta fuori la cosa che 
 Paolo aveva esattamente quello che al collega promosso mancava: l'interesse sincero per le persone e la calma di affiancarle senza sostituirsi. Nessuno lo aveva notato, perché sui numeri individuali non spiccava come l'altro. Ma il ruolo di guida non si legge dai numeri di vendita. Si legge da come una persona è fatta dentro, e quello a occhio non si vede.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/guida">Scarica la guida gratis &rarr;</a>
-<p>Il metodo che c'è sotto questo caso l'ho scritto tutto in una guida: «dal Management all'Engagement». Dentro trovi come si fa, i numeri di chi l'ha già applicato e cinque cose da fare da domani mattina. La scarichi gratis, con nome e mail.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Cosa ho fatto, in quest'ordine.

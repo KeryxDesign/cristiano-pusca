@@ -4,7 +4,7 @@ kicker: "UN CASO REALE DI FORMAZIONE"
 hook: "Avevano costruito un metodo che sulla carta funzionava. Sette commerciali, una società di marketing, una di formazione. Poi mi sono seduto in macchina accanto a ognuno di loro, e ho capito perché non girava."
 excerpt: "Una società di servizi aveva fatto le cose per bene: un processo costruito con consulenti, una rete da sette persone, formazione per tutti. Eppure i numeri non venivano. Affiancando i venditori uno a uno ho trovato l'errore. Era a monte, e nessuno lo aveva visto."
 order: 2
-cover: "/img/cristiano-1on1.webp"
+cover: "/img/cristiano-meeting.webp"
 ogImage: "/img/cristiano-cta.webp"
 ctaHook: "Se la tua rete è stata formata e i numeri non si muovono lo stesso, parliamone."
 ---
@@ -52,8 +52,8 @@ Infine ho rifatto la formazione. Non sulle tecniche di vendita uguali per tutti,
 Il risultato, a parità di mercato e a parità di persone, è stato <span class="caso-num">+14% di produzione in nove settimane</span>. Stessi venditori, stessi clienti, stesso periodo dell'anno. È cambiato solo che ognuno è stato formato per quello che era, e per il lavoro che faceva davvero.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/scanner">Misura la rete vendita &rarr;</a>
-<p>Se la tua rete è stata formata e i numeri non si muovono, il test ti dà un primo punto fermo. Dieci domande, tre minuti, un numero in euro: quanto ti costa la rete così com'è oggi.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Quanto costa una rete che gira male, ogni anno.

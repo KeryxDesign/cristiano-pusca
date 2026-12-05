@@ -1,354 +1,485 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Testimonial from '../components/Testimonial.astro';
+import ContattiBand from '../components/ContattiBand.astro';
 ---
 
 <Layout
-	title="Metodo BEDo: Human Value First | Cristiano Pusca"
-	description="Il metodo BEDo (Being, Doing) di Cristiano Pusca: assessment comportamentali, coaching valoriale brevettato, training neuroscientifici. La persona giusta nel ruolo giusto, prima di tutto."
+  title="Metodo BEDo e Assessment PDA per PMI | Cristiano Pusca"
+  description="Prima misuri chi hai davanti, poi decidi ruoli, deleghe e interventi. Come il Metodo BEDo e l'assessment PDA risolvono blocchi di collaboratori, venditori e team."
 >
-	<!-- ═══════════════════════════════════════════
-	     HERO — DARK
-	     ═══════════════════════════════════════════ -->
-	<section class="relative overflow-hidden pt-28 pb-16 md:pt-32 md:pb-24 bg-dark">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-dark-light to-sky-muted/30"></div>
-		<div class="absolute top-20 right-[10%] w-80 h-80 rounded-full bg-sky/[0.05] blur-[100px]"></div>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-bar"></span>METODO BEDo · ASSESSMENT PDA PER PMI</p>
+        <h1>Prima misuri chi hai davanti. Poi decidi cosa fargli fare.</h1>
+        <p class="hero-sub">Quasi tutti intervengono sul <strong>Doing</strong> (corsi, provvigioni, nuove regole, richiami) senza aver mai misurato il <strong>Being</strong>, cioè come reagiscono davvero le persone nel loro ruolo. Il Metodo BEDo inverte l'ordine: parte dai dati comportamentali del PDA e solo dopo tocca ruoli, deleghe e vendite.</p>
+        <div class="hero-cta-wrap">
+          <a class="btn btn-terracotta" href="/contatti">Parla con Cristiano</a>
+        </div>
+      </div>
 
-		<div class="w-full max-w-6xl mx-auto px-6 relative">
-			<div class="grid md:grid-cols-[1fr_320px] gap-10 md:gap-14 items-center">
-				<div>
-					<p class="text-sky-light text-sm font-heading font-semibold tracking-wider uppercase mb-5">Metodo BEDo</p>
-					<h1 class="text-3xl md:text-5xl font-medium leading-[1.15] mb-6 text-white">
-						Prima chi sei. <span class="text-sky-light">Poi cosa fai.</span>
-					</h1>
-					<p class="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl">
-						BEDo è la metodologia che ho costruito in oltre trent'anni di lavoro nelle reti vendita italiane. <strong class="text-white">Essere prima di fare:</strong> tre strumenti integrati che servono a far stare al posto giusto le persone giuste, e a misurare il valore che generano per sé e per l'azienda.
-					</p>
-				</div>
-				<!-- Foto hero -->
-				<div class="hidden md:flex justify-center">
-					<div class="rounded-2xl ring-2 ring-white/10 overflow-hidden shadow-2xl shadow-sky/10">
-						<img src="/img/cristiano-1on1.webp" alt="Cristiano Pusca in sessione 1-on-1" class="w-72 lg:w-80 h-auto object-cover" loading="eager" />
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+      <figure class="hero-figure">
+        <img src="/img/pusca-0073.webp" alt="Cristiano Pusca al tavolo di lavoro mentre analizza i profili comportamentali con il team" loading="eager" />
+        <figcaption class="hero-caption">Il Metodo BEDo parte sempre da una fotografia oggettiva dei ruoli reali in azienda.</figcaption>
+      </figure>
+    </div>
+  </section>
 
-	<!-- ═══════════════════════════════════════════
-	     COSA RISOLVE — BIANCO
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-28 bg-white">
-		<div class="max-w-4xl mx-auto px-6">
-			<div class="section-divider mb-6"></div>
-			<h2 class="text-3xl md:text-4xl font-medium mb-4 text-gray-900">Cosa risolve BEDo, nelle PMI italiane.</h2>
-			<p class="text-gray-700 text-lg leading-relaxed mb-10">
-				Le aziende con cui lavoro si riconoscono in uno o più di questi blocchi. Sono problemi diversi che convergono sulla stessa radice: persone fuori posto, e nessun modo strutturato per accorgersene prima.
-			</p>
+  <!-- SEZIONE 1: I 3 PROBLEMI -->
+  <section class="band-paper" aria-labelledby="problemi-bedo-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eyebrow-bar"></span>TRE SINTOMI, UNA SOLA RADICE</p>
+        <h2 id="problemi-bedo-title">Dove si bloccano le PMI (e perché i rimedi soliti durano poco).</h2>
+        <p class="sec-lead">Collaboratori, venditori e team sembrano tre problemi separati. In realtà nascono quasi sempre dallo stesso errore: chiedere a una persona di lavorare ogni giorno contro la propria natura.</p>
+      </div>
 
-			<div class="grid md:grid-cols-2 gap-5 md:gap-6">
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">01</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Troppa dipendenza dal titolare</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Sei tu il collo di bottiglia. Se ti fermi tu, si ferma tutto.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">02</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Dipendenza da poche figure chiave</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Tre persone valide ti fanno il fatturato. Se una se ne va, va via un pezzo di azienda.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">03</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Problemi di liquidità</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Niente ottimizzazione, niente investimenti. Si va avanti mese per mese.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">04</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Vendita e produzione instabili</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Nessuna struttura, nessun metodo, nessuna previsione affidabile.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">05</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Pochi clienti</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Si va a "rimandite", in attesa che squilli il telefono. Nessun investimento in marketing.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">06</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Solo focus su fatturato</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Si guarda il giro, non il margine. Niente controllo di gestione strutturato.</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">07</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Conservatorismo</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Niente evoluzione, niente innovazione, niente sperimentazione. "Abbiamo sempre fatto così."</p>
-				</div>
-				<div class="card-light p-6">
-					<p class="text-sky-700 text-xs font-heading font-bold tracking-wider uppercase mb-2">08</p>
-					<h3 class="text-gray-900 font-medium text-lg mb-2">Investimento percepito come rischio</h3>
-					<p class="text-gray-700 text-sm leading-relaxed">Si agisce di pancia, non di metodo. Si rimanda finché la pancia non ti tira definitivamente da una parte.</p>
-				</div>
-			</div>
-		</div>
-	</section>
+      <div class="bedo-problems">
+        <!-- 1. Collaboratori -->
+        <article id="collaboratori" class="bedo-prob-card" style="scroll-margin-top: 96px;">
+          <div class="prob-top">
+            <svg class="prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            <h3>1. Collaboratori che non collaborano</h3>
+          </div>
+          <div class="bedo-prob-cols">
+            <div>
+              <p class="bedo-col-label">La scena in azienda</p>
+              <p>Reparti a compartimenti stagni, scaricabarile tra ufficio e produzione, frasi come «non è compito mio» o «si è sempre fatto così». Alla fine ogni imprevisto risale fino alla tua scrivania.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label">Perché i rimedi soliti non reggono</p>
+              <p>Un corso di comunicazione o una riunione di richiamo cambiano il clima per dieci giorni. Appena torna la pressione, ognuno rientra nelle proprie difese e gli attriti ricominciano.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label bedo-col-label-emerald">Come interviene BEDo + PDA</p>
+              <p>Il PDA mostra nero su bianco perché due persone capaci si scontrano: per esempio un profilo rapido e diretto che lavora accanto a un profilo prudente e orientato alle procedure.</p>
+              <p>Quando i profili vengono letti e condivisi con metodo, nasce la <strong>doppia consapevolezza</strong>: lo stile frontale di un collega smette di sembrare un attacco personale e diventa un tratto leggibile. Da lì si disegnano deleghe e confini di ruolo che ogni persona può reggere davvero.</p>
+            </div>
+          </div>
+        </article>
 
-	<!-- ═══════════════════════════════════════════
-	     BANNER FOTO TRA SEZIONI
-	     ═══════════════════════════════════════════ -->
-	<section class="relative h-64 md:h-80 overflow-hidden">
-		<img src="/img/pusca-0073.webp" alt="Cristiano Pusca al lavoro con un team" class="w-full h-full object-cover" loading="lazy" />
-		<div class="absolute inset-0 bg-gradient-to-t from-dark/40 to-transparent"></div>
-	</section>
+        <!-- 2. Venditori -->
+        <article id="venditori" class="bedo-prob-card" style="scroll-margin-top: 96px;">
+          <div class="prob-top">
+            <svg class="prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/>
+              <polyline points="16 17 22 17 22 11"/>
+            </svg>
+            <h3>2. Venditori che non vendono</h3>
+          </div>
+          <div class="bedo-prob-cols">
+            <div>
+              <p class="bedo-col-label">La scena in azienda</p>
+              <p>La rete gestisce i clienti storici, fa visite ma porta pochi nomi nuovi, evita il telefono a freddo e quando la trattativa conta davvero i clienti chiave chiedono ancora di parlare con te.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label">Perché i rimedi soliti non reggono</p>
+              <p>Aumentare le provvigioni, cambiare CRM o mandare tutti allo stesso corso d'aula non cambia la natura di chi hai in squadra. Un bravo gestore di relazioni non diventa un cercatore di clienti solo perché gli alzi il premio.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label bedo-col-label-emerald">Come interviene BEDo + PDA</p>
+              <p>Il PDA distingue con dati oggettivi i <strong>cacciatori</strong> (portati ad aprire nuovi contatti e reggere il rifiuto) dai <strong>coltivatori</strong> (forti nel mantenere e far crescere clienti già acquisiti).</p>
+              <p>Ancora più utile: la sezione dedicata allo stile di vendita segnala esplicitamente quando un profilo percepisce la <strong>chiusura commerciale</strong> come una situazione conflittuale e tende a rimandarla. Sapendolo prima, smetti di forzare tutti nello stesso stampo e costruisci compiti e metodo sui punti di forza reali.</p>
+            </div>
+          </div>
+        </article>
 
-	<!-- ═══════════════════════════════════════════
-	     VISION / MISSION / PURPOSE — SLATE
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-28 bg-slate">
-		<div class="max-w-3xl mx-auto px-6">
-			<div class="section-divider mb-6"></div>
-			<h2 class="text-3xl md:text-4xl font-medium mb-10 text-gray-900">Da dove parto, ogni volta.</h2>
+        <!-- 3. Team -->
+        <article id="team" class="bedo-prob-card bedo-prob-card-emerald" style="scroll-margin-top: 96px;">
+          <div class="prob-top">
+            <svg class="prob-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="7" height="7" rx="1"/>
+              <rect x="15" y="7" width="7" height="7" rx="1"/>
+              <path d="M9 10.5h6"/>
+              <path d="M12 10.5V18"/>
+              <rect x="8.5" y="18" width="7" height="4" rx="1"/>
+            </svg>
+            <h3>3. Team che non performano</h3>
+          </div>
+          <div class="bedo-prob-cols">
+            <div>
+              <p class="bedo-col-label">La scena in azienda</p>
+              <p>Prese una per una sono persone valide, ma il gruppo gira a metà velocità. Capita spesso dopo la classica <strong>promozione disastro</strong>: premi il tuo miglior tecnico mettendolo a gestire persone, e in pochi mesi perdi un ottimo tecnico senza aver guadagnato un capo.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label">Perché i rimedi soliti non reggono</p>
+              <p>Aggiungere nuove risorse, fare team building ricreativi o moltiplicare le riunioni non risolve ruoli sovrapposti e zone di nessuno. Aumenta solo il rumore di fondo e la stanchezza del gruppo.</p>
+            </div>
+            <div>
+              <p class="bedo-col-label bedo-col-label-emerald">Come interviene BEDo + PDA</p>
+              <p>La mappa comportamentale fotografa l'intera squadra come una rosa di rugby: mostra dove ci sono doppioni, quali funzioni restano scoperte e chi sta consumando energia in un ruolo che non gli appartiene.</p>
+              <p>Prima di cambiare persone o investire in nuovi strumenti, riallinei posizioni, responsabilità e ritmi di lavoro.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-			<div class="relative bg-white border-l-4 border-sky rounded-r-2xl p-8 md:p-10 mb-10">
-				<p class="text-gray-900 text-2xl md:text-3xl leading-snug font-medium">
-					Al primo posto, sempre, il valore dell'essere umano.
-				</p>
-			</div>
+  <!-- SEZIONE 2: DENTRO L'ASSESSMENT PDA -->
+  <section class="band-white" aria-labelledby="pda-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eyebrow-bar eyebrow-bar-emerald"></span>LO STRUMENTO OGGETTIVO</p>
+        <h2 id="pda-title">Cosa misura davvero il PDA in <span class="num-tab">10</span> minuti.</h2>
+        <p class="sec-lead">L'assessment <strong>PDA</strong> (<em>Personal Development Analysis</em>) nasce dal modello comportamentale di William Moulton Marston ed è diffuso oggi in <strong>oltre 45 paesi</strong> (fonte: Forbes Argentina). Si compila online in circa <strong>10 minuti</strong> (secondo PDA International) e trasforma sensazioni e opinioni «a pancia» in una lettura chiara dei comportamenti sul lavoro.</p>
+      </div>
 
-			<p class="text-gray-700 text-lg leading-relaxed mb-5">
-				Quello che faccio quando entro in un'azienda non è motivare. È <strong class="text-gray-900">aiutare persone e organizzazioni a superare gli ostacoli</strong> che non consentono di ottenere i risultati che vogliono. Le persone si addestrano a generare valore: per sé stesse, prima di tutto, e di conseguenza per l'azienda.
-			</p>
+      <div class="pda-grid">
+        <figure style="margin: 0;">
+          <div style="background: var(--paper); padding: clamp(18px, 3vw, 28px); border-radius: 3px;">
+            <img src="/img/pda-esempio/radar-comportamentale.webp" alt="Grafico Radar Comportamentale reale dell'assessment PDA" loading="lazy" />
+          </div>
+          <figcaption class="photo-caption-light">Estratto reale di un grafico comportamentale PDA con i 5 assi e il confronto tra profilo naturale e profilo adattato.</figcaption>
+        </figure>
 
-			<p class="text-gray-700 text-lg leading-relaxed">
-				Lavoro a partire dall'idea che <strong class="text-gray-900">non esistono aziende vincenti, ma persone che vincendo nei singoli ruoli fanno vincere l'azienda nel proprio mercato</strong>. Tutto il metodo BEDo nasce da qui: trovare le persone giuste, metterle nei posti giusti, addestrarle a fare quello che a loro riesce naturale.
-			</p>
-		</div>
-	</section>
+        <div>
+          <h3 style="margin-bottom: 20px;">I 5 assi comportamentali</h3>
+          <ul class="axes-list">
+            <li>
+              <svg class="axis-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+              <span><strong>Rischio:</strong> come la persona affronta sfide, incertezza e decisioni rapide. Alto Rischio significa orientamento all'azione e al risultato; Basso Rischio significa prudenza e attenzione alla sicurezza.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span><strong>Estroversione:</strong> come comunica, coinvolge e influenza gli altri. Alta Estroversione indica energia nella relazione e persuasione; Bassa Estroversione indica riflessione, autonomia e focus sul compito.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span><strong>Pazienza:</strong> come gestisce ritmo, costanza, routine e cambiamenti. Alta Pazienza porta metodo e tenuta sul lungo periodo; Bassa Pazienza porta senso d'urgenza, rapidità e insofferenza verso la lentezza.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              <span><strong>Norme:</strong> come si rapporta a regole, procedure e precisione. Alte Norme significano ordine, accuratezza e rispetto degli standard; Basse Norme significano flessibilità e indipendenza operativa.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" style="color: var(--terracotta);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="3"/>
+                <line x1="12" y1="2" x2="12" y2="5"/>
+                <line x1="12" y1="19" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="5" y2="12"/>
+                <line x1="19" y1="12" x2="22" y2="12"/>
+              </svg>
+              <span><strong>Autocontrollo (5° asse indipendente):</strong> non è un semplice quadrante aggiuntivo, ma l'asse che modula tutti gli altri quattro. Misura la regolazione emotiva, la lucidità sotto pressione e il grado di disciplina razionale rispetto alla spontaneità.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
 
-	<!-- ═══════════════════════════════════════════
-	     I 3 STRUMENTI / 3 FASI — BIANCO
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-28 bg-white">
-		<div class="max-w-5xl mx-auto px-6">
-			<div class="section-divider mb-6"></div>
-			<h2 class="text-3xl md:text-4xl font-medium mb-4 text-gray-900">Tre strumenti, una sequenza.</h2>
-			<p class="text-gray-700 text-lg leading-relaxed mb-12 max-w-3xl">
-				BEDo non è un singolo strumento. È una sequenza di tre fasi che lavorano insieme: prima si <strong class="text-gray-900">misura</strong>, poi si <strong class="text-gray-900">allinea</strong>, poi si <strong class="text-gray-900">addestra</strong>. Saltare una fase significa lavorare sul corpo sbagliato.
-			</p>
+      <!-- Tavole reali dei 4 assi -->
+      <div class="axes-gallery" aria-label="Estratti reali dei grafici PDA sui quattro assi principali">
+        <figure class="axis-plate">
+          <img src="/img/pda-esempio/asse-rischio.webp" alt="Estratto report PDA: asse Rischio" loading="lazy" />
+          <figcaption>Asse Rischio · Azione e decisione</figcaption>
+        </figure>
+        <figure class="axis-plate">
+          <img src="/img/pda-esempio/asse-estroversione.webp" alt="Estratto report PDA: asse Estroversione" loading="lazy" />
+          <figcaption>Asse Estroversione · Relazione e persuasione</figcaption>
+        </figure>
+        <figure class="axis-plate">
+          <img src="/img/pda-esempio/asse-pazienza.webp" alt="Estratto report PDA: asse Pazienza" loading="lazy" />
+          <figcaption>Asse Pazienza · Ritmo e tenuta</figcaption>
+        </figure>
+        <figure class="axis-plate">
+          <img src="/img/pda-esempio/asse-norme.webp" alt="Estratto report PDA: asse Norme" loading="lazy" />
+          <figcaption>Asse Norme · Metodo e standard</figcaption>
+        </figure>
+      </div>
 
-			<div class="space-y-6">
-				<!-- 1. Assessment -->
-				<div class="card-light p-7 md:p-9 border-l-4 border-sky">
-					<div class="flex items-start gap-5">
-						<div class="shrink-0 w-12 h-12 rounded-full bg-sky/10 flex items-center justify-center">
-							<span class="text-sky font-heading font-bold text-xl">1</span>
-						</div>
-						<div>
-							<h3 class="text-xl md:text-2xl font-medium text-gray-900 mb-3">Assessment Comportamentali</h3>
-							<p class="text-gray-700 text-base md:text-lg leading-relaxed mb-3">
-								Strumenti validati e certificati, che permettono di scoprire <strong class="text-gray-900">attitudini e motivazioni</strong> dei singoli profili. La persona giusta nel posto giusto: prima però bisogna sapere chi si ha davanti, in modo oggettivo e non a istinto.
-							</p>
-							<a href="/chi-tiene-il-gioco" class="text-sky font-heading font-semibold text-base hover:text-sky-light inline-flex items-center gap-1.5 group">
-								Parti da Chi Tiene il Gioco
-								<svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-							</a>
-						</div>
-					</div>
-				</div>
+      <!-- Tre indicatori -->
+      <h3 style="margin: clamp(2.8rem, 5vw, 4rem) 0 24px 0;">Tre indicatori che fanno la differenza in azienda</h3>
+      <div class="steps-grid" style="margin-bottom: 0;">
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--terracotta);">01</span>
+          </div>
+          <h4 class="indicator-title">Profilo Naturale vs Profilo Adattato al Ruolo</h4>
+          <p style="margin: 0;">Il Profilo Naturale mostra come la persona agisce spontaneamente; il Profilo Adattato mostra come sente di <em>dover</em> comportarsi oggi nel suo ruolo. Quando i due profili coincidono, la persona lavora a favore di corrente. Quando il divario è ampio e dura mesi, la persona si consuma, rende meno o lascia l'azienda.</p>
+        </div>
 
-				<!-- 2. Coaching Valoriale -->
-				<div class="card-light p-7 md:p-9 border-l-4 border-sky">
-					<div class="flex items-start gap-5">
-						<div class="shrink-0 w-12 h-12 rounded-full bg-sky/10 flex items-center justify-center">
-							<span class="text-sky font-heading font-bold text-xl">2</span>
-						</div>
-						<div>
-							<h3 class="text-xl md:text-2xl font-medium text-gray-900 mb-3">Coaching Valoriale <span class="text-gray-500 text-base font-normal">(metodologia brevettata)</span></h3>
-							<p class="text-gray-700 text-base md:text-lg leading-relaxed">
-								Metodologia brevettata che consente di <strong class="text-gray-900">esplicitare sia i valori personali sia quelli aziendali</strong> allo scopo di allinearli. Niente speech motivazionale: una procedura sistematica che porta a galla i valori reali della persona e li mette accanto a quelli dell'organizzazione. Dove combaciano, l'energia si moltiplica. Dove non combaciano, si lavora.
-							</p>
-						</div>
-					</div>
-				</div>
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--terracotta);">02</span>
+          </div>
+          <h4 class="indicator-title">Equilibrio Energetico</h4>
+          <p style="margin: 0;">Mette a confronto l'energia disponibile della persona con quella richiesta dal ruolo attuale. Permette di vedere subito se un collaboratore si sente sotto-utilizzato, valorizzato o vicino al sovraccarico.</p>
+        </div>
 
-				<!-- 3. Training Neuroscientifici -->
-				<div class="card-light p-7 md:p-9 border-l-4 border-sky">
-					<div class="flex items-start gap-5">
-						<div class="shrink-0 w-12 h-12 rounded-full bg-sky/10 flex items-center justify-center">
-							<span class="text-sky font-heading font-bold text-xl">3</span>
-						</div>
-						<div>
-							<h3 class="text-xl md:text-2xl font-medium text-gray-900 mb-3">Training Neuroscientifici</h3>
-							<p class="text-gray-700 text-base md:text-lg leading-relaxed">
-								Percorsi avanzati di <strong class="text-gray-900">alta formazione</strong>, che hanno come unico fine quello di addestrare le persone a <strong class="text-gray-900">generare valore</strong> (sia per sé sia per l'azienda). Le metodologie sono basate su evidenze di neuroscienze cognitive applicate alla vendita e al management. Si lavora sul cervello che decide, negozia, vende. Non sulle slide.
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--terracotta);">03</span>
+          </div>
+          <h4 class="indicator-title">Indicatore di Coerenza</h4>
+          <p style="margin: 0;">Controlla la tenuta interna del questionario e segnala se la persona ha risposto in modo distratto, contraddittorio o cercando di «indovinare» il profilo che piace all'azienda. Evita di prendere decisioni su dati falsati.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-			<p class="text-gray-700 text-lg mt-10 text-center max-w-2xl mx-auto">
-				Il lavoro è educare le persone a <strong class="text-gray-900">essere (to Be)</strong> e addestrarle a <strong class="text-gray-900">fare (to Do)</strong> ciò che serve per ottenere.
-			</p>
-		</div>
-	</section>
+  <!-- REPORT PDA + RIQUADRO ETICO -->
+  <section class="band-paper" aria-labelledby="report-pda-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eyebrow-bar"></span>LETTURE MIRATE</p>
+        <h2 id="report-pda-title">Cosa trovi nei report PDA.</h2>
+        <p class="sec-lead">A seconda del problema su cui interveniamo, il sistema genera letture mirate, scritte per essere capite e usate dall'imprenditore:</p>
+      </div>
 
-	<!-- ═══════════════════════════════════════════
-	     COME GENERIAMO VALORE — DARK
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-28 bg-dark relative overflow-hidden">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-dark-light to-sky-muted/20"></div>
-		<div class="max-w-5xl mx-auto px-6 relative">
-			<p class="text-sky-light text-sm font-heading font-semibold tracking-wider uppercase mb-3">Come lavoro</p>
-			<h2 class="text-3xl md:text-4xl font-medium mb-12 text-white">Tre cose concrete che faccio sempre.</h2>
+      <div class="reports-grid">
+        <article class="report-item">
+          <h3>Report Individuale</h3>
+          <p>Stile naturale e adattato, stile decisionale, stile di vendita (dalla presentazione alla gestione delle obiezioni fino alla chiusura), leve motivazionali e aree di sviluppo.</p>
+        </article>
+        <article class="report-item">
+          <h3>Job Fit (Compatibilità con il Ruolo)</h3>
+          <p>Confronta il profilo naturale della persona con le richieste concrete di una posizione specifica (per esempio venditore cacciatore, gestore clienti, capo reparto o amministrazione).</p>
+        </article>
+        <article class="report-item">
+          <h3>Leadership Matching</h3>
+          <p>Mette accanto il profilo del titolare o del responsabile e quello del singolo collaboratore, per prevenire attriti comunicativi e calibrare deleghe e feedback.</p>
+        </article>
+        <article class="report-item">
+          <h3>Group Trends</h3>
+          <p>Fotografa la squadra nel suo insieme, evidenziando la distribuzione sui 5 assi, l'equilibrio energetico del gruppo, le sovrapposizioni e le aree scoperte.</p>
+        </article>
+      </div>
 
-			<div class="grid md:grid-cols-3 gap-6 md:gap-8">
-				<div class="bg-white/5 backdrop-blur ring-1 ring-white/10 rounded-2xl p-6 md:p-7">
-					<p class="text-sky-light text-xs font-heading font-bold tracking-wider uppercase mb-3">01 · Persone prima</p>
-					<p class="text-white text-lg leading-relaxed">
-						Quando entro in azienda <strong>parto da chi c'è</strong>, non da quello che si dovrebbe fare. Persona per persona, assessment per assessment.
-					</p>
-				</div>
-				<div class="bg-white/5 backdrop-blur ring-1 ring-white/10 rounded-2xl p-6 md:p-7">
-					<p class="text-sky-light text-xs font-heading font-bold tracking-wider uppercase mb-3">02 · Dentro il tuo mercato</p>
-					<p class="text-white text-lg leading-relaxed">
-						Studio il tuo settore, il tuo ciclo di vendita, i tuoi numeri reali. <strong>Niente pacchetti standard</strong>: il metodo si applica al tuo caso, non al caso medio.
-					</p>
-				</div>
-				<div class="bg-white/5 backdrop-blur ring-1 ring-white/10 rounded-2xl p-6 md:p-7">
-					<p class="text-sky-light text-xs font-heading font-bold tracking-wider uppercase mb-3">03 · Risultato misurabile</p>
-					<p class="text-white text-lg leading-relaxed">
-						KPI concordati all'inizio. <strong>Ogni fase si chiude su un risultato</strong> verificato sui tuoi numeri, non su sensazioni. Se non ci siamo, ci fermiamo e ridiscutiamo.
-					</p>
-				</div>
-			</div>
+      <!-- Riquadro etico -->
+      <div style="margin-top: clamp(3rem, 5vw, 4.5rem);">
+        <h3>Riquadro etico: cosa misura e cosa NON misura</h3>
+        <div class="ethics-grid">
+          <div class="ethics-col ethics-col-ok">
+            <h4 class="indicator-title" style="color: var(--emerald);">Cosa misura il PDA</h4>
+            <ul class="ethics-list">
+              <li>
+                <svg class="x-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span>Comportamenti lavorativi osservabili (decisioni, relazione, ritmo, regole, pressione).</span>
+              </li>
+              <li>
+                <svg class="x-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span>Compatibilità tra stile naturale della persona e richieste del ruolo.</span>
+              </li>
+              <li>
+                <svg class="x-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                <span>Dati oggettivi per ridurre il margine d'errore su ruoli, deleghe e selezioni.</span>
+              </li>
+            </ul>
+          </div>
 
-			<p class="text-gray-300 text-lg md:text-xl italic mt-12 text-center max-w-3xl mx-auto">
-				"Vogliamo arrivare sulla vetta, cerchiamo compagni di viaggio."
-			</p>
-		</div>
-	</section>
+          <div class="ethics-col ethics-col-no">
+            <h4 class="indicator-title" style="color: var(--terracotta);">Cosa NON misura il PDA</h4>
+            <ul class="ethics-list">
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span>Non misura la personalità profonda né fa diagnosi psicologiche o cliniche.</span>
+              </li>
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span>Non è una pagella «bravo/cattivo»: non esistono profili giusti o sbagliati in assoluto.</span>
+              </li>
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span>Non sostituisce il tuo giudizio da imprenditore: lo poggia su fatti verificabili.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
 
-	<!-- ═══════════════════════════════════════════
-	     SERVIZI — BIANCO
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-28 bg-white">
-		<div class="max-w-4xl mx-auto px-6">
-			<div class="section-divider mb-6"></div>
-			<h2 class="text-3xl md:text-4xl font-medium mb-12 text-gray-900">Su cosa lavoriamo concretamente.</h2>
+        <div class="bridge-band" style="margin-top: 28px;">
+          <strong>Nota di metodo:</strong> il report da solo è un foglio di carta. Il valore sta nel leggerlo dentro il contesto reale della tua azienda e tradurlo in scelte operative.
+        </div>
+      </div>
+    </div>
+  </section>
 
-			<div class="space-y-5">
-				<div class="card-light p-6 md:p-7">
-					<h3 class="text-gray-900 font-medium text-lg md:text-xl mb-2">Selezione e valorizzazione persone</h3>
-					<p class="text-gray-700 leading-relaxed">
-						Affiancamento nella <strong class="text-gray-900">selezione di nuovi profili</strong> e nella valorizzazione di quelli già in organico. La persona giusta nel giusto posto, prima che il ruolo le costi cinque mesi di stipendio senza risultato.
-					</p>
-				</div>
-				<div class="card-light p-6 md:p-7">
-					<h3 class="text-gray-900 font-medium text-lg md:text-xl mb-2">Advisoring negoziale</h3>
-					<p class="text-gray-700 leading-relaxed">
-						Supporto agli executive nella <strong class="text-gray-900">risoluzione di conflitti</strong> e in trattative particolarmente delicate, dove l'esito influisce sui margini o sul futuro dell'azienda.
-					</p>
-				</div>
-				<div class="card-light p-6 md:p-7">
-					<h3 class="text-gray-900 font-medium text-lg md:text-xl mb-2">Consulenza vendite e acquisti</h3>
-					<p class="text-gray-700 leading-relaxed">
-						Costruire <strong class="text-gray-900">relazioni più solide</strong> con clienti e fornitori e aumentare la marginalità delle trattative. Niente tecniche di vendita: ridisegno del modo in cui le persone della rete si rapportano con il mercato.
-					</p>
-				</div>
-				<div class="card-light p-6 md:p-7">
-					<h3 class="text-gray-900 font-medium text-lg md:text-xl mb-2">Percorsi avanzati di alta formazione</h3>
-					<p class="text-gray-700 leading-relaxed">
-						Trasferire le più moderne <strong class="text-gray-900">metodologie comportamentali e neuroscientifiche</strong> agli executive, perché possano vincere nel proprio ruolo con autonomia. Niente speech: training operativo.
-					</p>
-				</div>
-			</div>
-		</div>
-	</section>
+  <!-- SEZIONE 3: I 3 TEMPI DEL LAVORO IN AZIENDA -->
+  <section class="band-white" aria-labelledby="tempi-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eyebrow-bar eyebrow-bar-emerald"></span>DAL DATO AL CAMPO</p>
+        <h2 id="tempi-title">Come trasformiamo la misura in risultati operativi.</h2>
+      </div>
 
-	<!-- ═══════════════════════════════════════════
-	     PULL-QUOTE — SLATE
-	     ═══════════════════════════════════════════ -->
-	<section class="py-16 md:py-20 bg-slate">
-		<div class="max-w-3xl mx-auto px-6">
-			<div class="relative bg-white border-l-4 border-sky rounded-r-2xl p-8 md:p-10">
-				<svg class="absolute top-4 left-4 w-10 h-10 text-sky/20" fill="currentColor" viewBox="0 0 24 24"><path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/></svg>
-				<p class="text-gray-800 text-xl md:text-2xl leading-snug font-medium relative pl-8">
-					In oltre trent'anni ho lavorato sulle reti vendita di PMI italiane. <span class="text-gray-900 font-semibold">Il punto di partenza è sempre lo stesso: capire chi hai in squadra, prima di decidere cosa fargli fare.</span>
-				</p>
-			</div>
-		</div>
-	</section>
+      <div class="steps-grid" style="margin-bottom: 0;">
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--emerald);">01</span>
+            <svg class="step-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3 2"/>
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 10px;">1. Misura oggettiva (Being)</h3>
+          <p style="margin: 0;">Le persone coinvolte compilano il PDA online. Leggiamo i profili uno per uno e fotografiamo punti di forza, adattamenti forzati ed equilibrio energetico, senza opinioni a sensazione.</p>
+        </div>
 
-	<!-- ═══════════════════════════════════════════
-	     TESTIMONIANZE — DARK
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-24 bg-dark relative overflow-hidden">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-dark-light to-sky-muted/15"></div>
-		<div class="max-w-5xl mx-auto px-6 relative">
-			<p class="text-sky-light text-sm font-heading font-semibold tracking-wider uppercase mb-3">Hanno applicato il metodo</p>
-			<h2 class="text-3xl md:text-4xl font-medium mb-3 text-white">Cosa è cambiato in azienda.</h2>
-			<p class="text-gray-300 text-base md:text-lg mb-10">
-				Tre risposte concrete dagli imprenditori che hanno applicato BEDo. <a href="/press#testimonianze" class="text-sky-light underline hover:text-white">Leggi tutte le testimonianze</a>.
-			</p>
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--emerald);">02</span>
+            <svg class="step-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 10px;">2. Allineamento di ruoli e deleghe</h3>
+          <p style="margin: 0;">Incrociamo i dati del PDA con l'organigramma reale, i numeri e i flussi di lavoro. Qui emergono le sovrapposizioni, i colli di bottiglia e le persone fuori posizione: decidiamo insieme cosa riallineare.</p>
+        </div>
 
-			<div class="grid md:grid-cols-3 gap-5 md:gap-6">
-				<Testimonial
-					name="Gianluca B."
-					role="Titolare"
-					company="Pelletteria Graziella srl"
-					logo="/logos/graziella.jpg"
-					text='Cristiano mi ha dato <mark class="bg-yellow-100/95 px-1 py-0.5 rounded font-semibold text-gray-900">la visione e la forza per affrontare una situazione societaria non più accettabile</mark>. Da lì continua ad aiutarmi sul personale: è il filtro giusto tra proprietà e dipendenti. Adesso lavoriamo sulla responsabilità e sul rispetto dell organigramma.'
-					variant="compact"
-					theme="dark"
-				/>
-				<Testimonial
-					name="Francesca M."
-					role="HR Manager"
-					company="Mistral Group srl"
-					logo="/logos/mistral.png"
-					text='Il lavoro di Cristiano ha migliorato i processi e i flussi di informazione tra gli uffici. Il valore più grande: <mark class="bg-yellow-100/95 px-1 py-0.5 rounded font-semibold text-gray-900">ha catalizzato un'assunzione di responsabilità, empowerment vero</mark>.'
-					variant="compact"
-					theme="dark"
-				/>
-				<Testimonial
-					name="Maurizio S."
-					role="Titolare"
-					company="Vetroin srl"
-					logo=""
-					text='<mark class="bg-yellow-100/95 px-1 py-0.5 rounded font-semibold text-gray-900">Abbiamo risolto criticità importanti, creato nuove procedure</mark>, condiviso file e informazioni con tutto il team. <mark class="bg-yellow-100/95 px-1 py-0.5 rounded font-semibold text-gray-900">I collaboratori hanno preso più responsabilità</mark>, abbiamo fatto scelte chiare su figure chiave. Volevamo un team più coeso, ci siamo riusciti.'
-					variant="compact"
-					theme="dark"
-				/>
-			</div>
-		</div>
-	</section>
+        <div class="step-item-paper">
+          <div class="step-top">
+            <span class="step-num num-tab" style="color: var(--emerald);">03</span>
+            <svg class="step-icon" style="color: var(--emerald);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3 style="margin-bottom: 10px;">3. Affiancamento sul campo (Doing)</h3>
+          <p style="margin: 0;">Solo quando i ruoli sono chiari passiamo all'azione: metodo commerciale, gestione delle trattative, deleghe operative e ritmi di squadra. Niente lezioni astratte in aula, solo applicazione sui casi veri della tua PMI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-	<!-- ═══════════════════════════════════════════
-	     CTA FINALE — DARK
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-24 bg-dark-light relative">
-		<div class="absolute inset-0 bg-gradient-to-b from-dark to-dark-light"></div>
-		<div class="max-w-2xl mx-auto px-6 relative text-center">
-			<div class="flex justify-center mb-8">
-				<div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden ring-4 ring-sky/40 ring-offset-4 ring-offset-dark-light shadow-2xl">
-					<img src="/img/cristiano-cta.webp" alt="Cristiano Pusca" class="w-full h-full object-cover object-top" loading="lazy" />
-				</div>
-			</div>
-			<div class="section-divider mb-6 mx-auto"></div>
-			<h2 class="text-2xl md:text-3xl font-medium mb-6 text-white">
-				Il passo successivo
-			</h2>
-			<p class="text-gray-300 text-lg leading-relaxed mb-10">
-				Se hai riconosciuto la tua azienda in uno dei blocchi sopra, parliamone. Si parte sempre da una persona e da un assessment serio.
-			</p>
-
-			<div class="flex flex-col sm:flex-row gap-4 justify-center">
-				<a href="/esempio-report" class="btn-quiz text-base md:text-lg text-center">
-					Vedi un assessment d'esempio
-				</a>
-				<a href="/contatti" class="btn-inverted text-base md:text-lg text-center">
-					Scrivimi direttamente
-				</a>
-			</div>
-		</div>
-	</section>
+  <!-- CHIUSURA CONTATTI DIRETTI -->
+  <ContattiBand
+    title="Vuoi capire se BEDo + PDA ha senso per la tua azienda?"
+    lead="Scrivimi o chiamami direttamente. Mi racconti dove si è bloccata la squadra e capiamo subito, senza impegno, se partire da una misura oggettiva è la strada giusta."
+  />
 </Layout>
+
+<style>
+  .bedo-problems {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .bedo-prob-card {
+    background: var(--white);
+    padding: clamp(24px, 3.5vw, 36px);
+    border-radius: 3px;
+    border-left: 4px solid var(--terracotta);
+  }
+  .bedo-prob-card-emerald {
+    border-left-color: var(--emerald);
+  }
+  .bedo-prob-cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 32px);
+    margin-top: 20px;
+  }
+  .bedo-prob-cols p {
+    margin: 0 0 10px 0;
+    font-size: 0.98rem;
+  }
+  .bedo-prob-cols p:last-child {
+    margin-bottom: 0;
+  }
+  .bedo-col-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 8px !important;
+  }
+  .bedo-col-label-emerald {
+    color: var(--emerald);
+  }
+  .axes-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+  }
+  .axis-plate {
+    margin: 0;
+    background: var(--paper);
+    padding: 14px;
+    border-radius: 3px;
+  }
+  .axis-plate img {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+  }
+  .axis-plate figcaption {
+    margin-top: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .indicator-title {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.24rem;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    color: var(--ink);
+  }
+  .reports-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .report-item {
+    background: var(--white);
+    padding: 26px;
+    border-radius: 3px;
+    border-left: 4px solid var(--emerald);
+  }
+  .report-item h3 {
+    margin-bottom: 10px;
+  }
+  .report-item p {
+    margin: 0;
+  }
+
+  @media (max-width: 960px) {
+    .bedo-prob-cols,
+    .reports-grid {
+      grid-template-columns: 1fr;
+    }
+    .axes-gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 520px) {
+    .axes-gallery {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

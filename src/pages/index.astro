@@ -1,524 +1,327 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import TestimonialCarousel from '../components/TestimonialCarousel.astro';
+import ContattiBand from '../components/ContattiBand.astro';
 ---
 
-<Layout>
-	<!-- ═══════════════════════════════════════════
-	     HERO — SCURO con gradient di sfondo
-	     ═══════════════════════════════════════════ -->
-	<section class="relative overflow-hidden pt-24 pb-14 md:pt-28 md:pb-20 min-h-[72vh] md:min-h-[78vh] flex items-start bg-dark">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-dark-light to-sky-muted/40"></div>
-		<div class="absolute top-0 right-0 w-2/3 h-full bg-gradient-to-l from-sky/[0.07] to-transparent"></div>
-		<div class="absolute bottom-0 left-0 w-1/2 h-1/2 bg-gradient-to-tr from-accent/[0.05] to-transparent"></div>
-		<div class="absolute top-20 right-[10%] w-80 h-80 rounded-full bg-sky/[0.05] blur-[100px]"></div>
+<Layout
+  title="Cristiano Pusca · Metodo BEDo e Assessment PDA per PMI"
+  description="Prima di formare le persone, misurale. Con il Metodo BEDo e l'assessment PDA misuri i comportamenti reali prima di toccare ruoli, deleghe o vendite."
+>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-bar"></span>METODO BEDo · ASSESSMENT PDA PER PMI</p>
+        <h1>Prima di formare le persone, misurale.</h1>
+        <p class="hero-sub">Quando corsi e riunioni non bastano più, il problema non è la buona volontà. Con il Metodo BEDo e l'assessment PDA misuri le persone prima di toccare ruoli, deleghe o vendite.</p>
+        <div class="hero-cta-wrap">
+          <a class="btn btn-terracotta" href="/contatti">Parla con Cristiano</a>
+          <p class="hero-micro">Nessun test civetta, nessun pacchetto standard.</p>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="/img/pusca-0155.webp" alt="Cristiano Pusca al tavolo di lavoro con una collaboratrice" loading="eager" />
+        <figcaption class="hero-caption">Cristiano Pusca · Analista comportamentale certificato.</figcaption>
+      </figure>
+    </div>
+  </section>
 
-		<div class="w-full max-w-6xl mx-auto px-6 relative">
-			<!-- Foto mobile -->
-			<div class="flex md:hidden justify-center mb-6">
-				<div class="w-32 h-32 rounded-full ring-3 ring-sky/40 ring-offset-2 ring-offset-dark overflow-hidden shadow-xl shadow-sky/10">
-					<img src="/cristiano-pusca.webp" alt="Cristiano Pusca" width="1080" height="628" class="w-full h-full object-cover object-top" />
-				</div>
-			</div>
+  <!-- BARRA STAMPA -->
+  <section class="press-bar" aria-label="Pubblicazioni stampa">
+    <div class="container">
+      <div class="press-logos">
+        <img src="/logos/press/ilsole24ore-o-2021.svg" alt="Il Sole 24 Ore" />
+        <img src="/logos/press/Milano_Finanza_Logo-700x233.png" alt="Milano Finanza" class="logo-tall" />
+        <img src="/logos/press/fortune-500-logo-png_seeklogo-433786.png" alt="Fortune" />
+        <img src="/logos/press/Fanpage.it.png" alt="Fanpage" />
+      </div>
+    </div>
+  </section>
 
-			<div class="flex flex-col md:flex-row md:items-center md:gap-16">
-				<div class="flex-1">
-					<h1 class="text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.1] mb-4 text-white">
-						Sei il primo commerciale della tua azienda. <span class="text-sky-light">È la tua forza ed è il tuo tetto.</span>
-					</h1>
-					<p class="text-gray-200 text-base md:text-lg leading-relaxed mb-6 max-w-xl">
-						Costruisco reti vendita che camminano anche quando l'imprenditore non è al volante. Primo passo: <strong class="text-white">misurare chi hai in squadra</strong>. Così le decisioni le prendi su un numero, non su una sensazione.
-					</p>
+  <!-- SEZIONE 1: I 3 PROBLEMI -->
+  <section class="band-paper" aria-labelledby="problemi-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="problemi-title">Tre problemi diversi. La stessa radice.</h2>
+      </div>
 
-					<div class="block mb-8">
-						<a href="/scanner" class="btn-quiz text-base md:text-lg">
-							Calcola quanto ti costa la tua rete vendita
-							<svg class="inline w-5 h-5 ml-2 -mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-						</a>
-					</div>
+      <div class="prob-editorial">
+        <figure class="prob-photo">
+          <img src="/img/cristiano-team.webp" alt="Cristiano Pusca in sala riunioni con titolare e collaboratrici" loading="lazy" />
+        </figure>
 
-					<!-- Trust bar testate giornalistiche (sotto headline) -->
-					<div class="mt-2">
-						<p class="text-gray-400 text-[11px] font-heading font-medium tracking-wider uppercase mb-3">Hanno parlato del metodo BEDo</p>
-						<div class="flex flex-wrap items-center gap-x-9 md:gap-x-12 gap-y-5">
-							<a href="https://stream24.ilsole24ore.com/video/italia/valorizzare-capitale-umano-crescere-metodo-bedo/AFSRTxED" target="_blank" rel="noopener" aria-label="Il Sole 24 Ore" class="logo-press">
-								<img src="/logos/press/ilsole24ore-o-2021.svg" alt="Il Sole 24 Ore" loading="eager" />
-							</a>
-							<a href="https://mcusercontent.com/d327453d6178f9f8dfe810d6f/files/911d4179-3ced-d483-8aab-4cb1d4b40fd6/Pagina_MF_Milano_Finanza_Metodo_BEDo.pdf" target="_blank" rel="noopener" aria-label="Milano Finanza" class="logo-press logo-press-bg">
-								<img src="/logos/press/Milano_Finanza_Logo-700x233.png" alt="Milano Finanza" loading="eager" />
-							</a>
-							<a href="https://www.fortuneita.com/2025/05/22/imprese-familiari-a-rischio-il-92-delle-pmi-italiane-affronta-la-sfida-della-successione/" target="_blank" rel="noopener" aria-label="Fortune Italia" class="logo-press">
-								<img src="/logos/press/fortune-500-logo-png_seeklogo-433786.png" alt="Fortune" loading="eager" />
-							</a>
-							<a href="https://youmedia.fanpage.it/video/ZrDLi-SwCrwzV-f3" target="_blank" rel="noopener" aria-label="Fanpage video" class="logo-press logo-press-bg">
-								<img src="/logos/press/Fanpage.it.png" alt="Fanpage" loading="eager" />
-							</a>
-						</div>
-					</div>
-				</div>
+        <div class="prob-stack">
+          <article class="prob-item">
+            <div class="prob-top">
+              <svg class="prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <h3>1. Collaboratori che non collaborano</h3>
+            </div>
+            <p>Reparti a compartimenti stagni e scaricabarile: ogni imprevisto torna sulla tua scrivania.</p>
+            <p>Un corso dura dieci giorni: senza misurare come reagiscono sotto pressione, gli attriti tornano.</p>
+            <a class="prob-micro-link" href="/metodo-bedo#collaboratori">Come interviene il Metodo BEDo &rarr;</a>
+          </article>
 
-				<!-- Foto Cristiano -->
-				<div class="hidden md:flex shrink-0 items-center justify-center">
-					<div class="w-72 h-72 lg:w-96 lg:h-96 rounded-full ring-4 ring-sky/40 ring-offset-4 ring-offset-dark overflow-hidden shadow-2xl shadow-sky/10">
-						<img src="/cristiano-pusca.webp" alt="Cristiano Pusca" width="1080" height="628" class="w-full h-full object-cover object-top" />
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Freccia animata -->
-		<div class="absolute bottom-8 left-1/2 -translate-x-1/2">
-			<svg class="w-10 h-10 text-white animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
-		</div>
-	</section>
+          <article class="prob-item">
+            <div class="prob-top">
+              <svg class="prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/>
+                <polyline points="16 17 22 17 22 11"/>
+              </svg>
+              <h3>2. Venditori che non vendono</h3>
+            </div>
+            <p>Gestiscono solo clienti storici, non portano nomi nuovi e i clienti chiave vogliono te.</p>
+            <p>Provvigioni e corsi d'aula non trasformano un gestore di relazioni in un cercatore di clienti.</p>
+            <a class="prob-micro-link" href="/metodo-bedo#venditori">Come distingue cacciatori e coltivatori &rarr;</a>
+          </article>
+        </div>
+      </div>
 
-	<!-- ═══════════════════════════════════════════
-	     TESTIMONIANZE CAROSELLO — subito dopo hero
-	     ═══════════════════════════════════════════ -->
-	<TestimonialCarousel />
+      <div class="prob-editorial prob-reverse">
+        <article class="prob-item prob-emerald">
+          <div class="prob-top">
+            <svg class="prob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="7" height="7" rx="1"/>
+              <rect x="15" y="7" width="7" height="7" rx="1"/>
+              <path d="M9 10.5h6"/>
+              <path d="M12 10.5V18"/>
+              <rect x="8.5" y="18" width="7" height="4" rx="1"/>
+            </svg>
+            <h3>3. Team che non performano</h3>
+          </div>
+          <p>Persone valide una per una, ma promuovi il miglior tecnico a capo e perdi entrambi.</p>
+          <p>Nuovi innesti, CRM o team building non sistemano ruoli sovrapposti: aumentano solo il rumore.</p>
+          <a class="prob-micro-link" href="/metodo-bedo#team">Come riallinea ruoli e squadra &rarr;</a>
+        </article>
 
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 1 — IL PROBLEMA — SLATE (separa visivamente dal carosello bianco)
-	     ═══════════════════════════════════════════ -->
-	<section id="costi" class="py-20 md:py-32 bg-slate scroll-mt-20">
-		<div class="max-w-6xl mx-auto px-6">
-			<div class="text-center mb-16">
-				<div class="section-divider mb-6 mx-auto"></div>
-				<h2 class="text-3xl md:text-5xl font-medium mb-4">
-					Quando le persone si spengono,<br />
-					<span class="text-sky">l'azienda paga.</span>
-				</h2>
-				<p class="text-gray-700 text-lg leading-relaxed max-w-2xl mx-auto">
-					Il <strong class="text-sky">31,8%</strong> dei lavoratori italiani vive forme di burnout. Il 39% <strong class="text-gray-900">non si sente riconosciuto</strong>. Una persona che non si sente vista non vende. <strong class="text-gray-900">Sopravvive</strong>.
-				</p>
-				<p class="text-gray-400 text-xs mt-3 font-body">Rapporto Censis-Eudaimon 2025</p>
-			</div>
+        <figure class="prob-photo">
+          <img src="/img/pusca-0188.webp" alt="Cristiano Pusca in affiancamento con i responsabili aziendali" loading="lazy" />
+        </figure>
+      </div>
 
-			<div class="grid md:grid-cols-3 gap-6 md:gap-8">
-				<!-- Card 1 — Dipendenza dal titolare -->
-				<div class="card-light p-7 md:p-8 group relative overflow-hidden">
-					<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sky to-sky-light rounded-t-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mb-5">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-sky">Sei diventato il primo venditore in azienda, quando dovresti fare l'imprenditore</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-4">
-						Chiudi tutto da solo perché <strong class="text-gray-900">nessun altro si prende la responsabilità</strong>. Le figure chiave? Hai il terrore che se ne vadano. E quando succede, portano via clienti e know-how.
-					</p>
-					<p class="text-gray-800 text-[15px] font-bold">
-						Non sei un imprenditore. Sei diventato il venditore più pagato della tua azienda
-					</p>
-				</div>
+      <div class="bridge-band">
+        La radice è una sola: intervenire sul <strong>Doing</strong> (corsi, regole, provvigioni) prima di misurare il <strong>Being</strong> (chi hai davanti).
+      </div>
+    </div>
+  </section>
 
-				<!-- Card 2 — Team senza convinzione -->
-				<div class="card-light p-7 md:p-8 group relative overflow-hidden">
-					<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-sky-light to-accent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mb-5">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-sky">Non hai un dato vero su chi produce e chi galleggia</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-4">
-						Sai quanto fattura ognuno, ma non sai perché. Due venditori funzionano, due tirano avanti, su uno non sapresti dire cosa fa in una giornata. E non hai il tempo di scoprirlo.
-					</p>
-					<p class="text-gray-800 text-[15px] font-bold">
-						Gestisci una rete che in parte non vedi.
-					</p>
-				</div>
+  <!-- SEZIONE 2: METODO BEDo + PDA -->
+  <section class="band-forest" id="metodo" aria-labelledby="metodo-title">
+    <div class="container">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="eyebrow-bar"></span>METODO BEDo (BEING -&gt; DOING)</p>
+        <h2 id="metodo-title">Nel rugby non mandi un pilone a fare l'ala.</h2>
+        <p class="sec-lead">Chi recita un ruolo contro natura brucia energia e cala nei risultati. Il <strong>Metodo BEDo</strong> inverte l'ordine: prima misura i comportamenti reali con l'assessment <strong>PDA</strong> (10 minuti online, diffuso in oltre 45 paesi), poi allinea ruoli e azioni.</p>
+      </div>
 
-				<!-- Card 3 — Focus sbagliato -->
-				<div class="card-light p-7 md:p-8 group relative overflow-hidden">
-					<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent to-accent-dark opacity-0 group-hover:opacity-100 transition-opacity"></div>
-					<div class="w-12 h-12 rounded-2xl bg-accent-50 flex items-center justify-center mb-5">
-						<svg class="w-6 h-6 text-accent-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-sky">Corri per fatturare. Ma non controlli i margini</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-4">
-						Tutto il focus è sul <strong class="text-gray-900">fatturato a breve</strong>. Nessuno guarda il profitto, la marginalità, il controllo di gestione. I problemi di liquidità sono la conseguenza.
-					</p>
-					<p class="text-gray-800 text-[15px] font-bold">
-						Senza una strategia sulle persone, stai costruendo su sabbia
-					</p>
-				</div>
-			</div>
-		</div>
-	</section>
+      <div class="pda-grid">
+        <div class="radar-sheet">
+          <img src="/img/pda-esempio/radar-comportamentale.webp" alt="Grafico Radar Comportamentale reale dell'assessment PDA" loading="lazy" />
+        </div>
 
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 2 — HAI GIÀ PROVATO — SLATE
-	     ═══════════════════════════════════════════ -->
-	<section class="py-20 md:py-32 bg-slate relative">
-		<div class="max-w-6xl mx-auto px-6">
-			<div class="text-center mb-14">
-				<div class="section-divider mb-6 mx-auto"></div>
-				<h2 class="text-3xl md:text-5xl font-medium mb-3">
-					Hai già provato a risolvere.<br />
-					<span class="text-sky">Non ha funzionato. Ecco perché.</span>
-				</h2>
-			</div>
+        <div>
+          <p class="axes-title">I 5 assi PDA:</p>
+          <ul class="axes-list">
+            <li>
+              <svg class="axis-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+              <span><strong>Rischio:</strong> come decide e regge obiettivi sfidanti.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              <span><strong>Estroversione:</strong> come comunica e influenza le persone.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span><strong>Pazienza:</strong> come gestisce routine, ritmo e cambiamenti.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              <span><strong>Norme:</strong> come segue regole, ordine e precisione.</span>
+            </li>
+            <li>
+              <svg class="axis-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="3"/>
+                <line x1="12" y1="2" x2="12" y2="5"/>
+                <line x1="12" y1="19" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="5" y2="12"/>
+                <line x1="19" y1="12" x2="22" y2="12"/>
+              </svg>
+              <span><strong>Autocontrollo:</strong> come regola emozioni e lucidità sotto pressione.</span>
+            </li>
+          </ul>
+          <p class="pda-extra"><em>In più:</em> <strong>Profilo Naturale vs Adattato</strong> ed <strong>Equilibrio Energetico</strong>, per vedere quanta energia sta consumando oggi nel ruolo.</p>
+          <p style="margin: 22px 0 0 0;">
+            <a class="link-arrow-white" href="/metodo-bedo">Approfondisci il Metodo BEDo e i report PDA &rarr;</a>
+          </p>
+        </div>
+      </div>
 
-			<div class="grid md:grid-cols-3 gap-6 md:gap-8 mb-16">
-				<div class="card-light p-7 md:p-8">
-					<div class="w-10 h-10 rounded-xl bg-red-50 flex items-center justify-center mb-5">
-						<svg class="w-5 h-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-red-500">Il corso intensivo di 3 giorni</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-3">
-						Tre giorni di entusiasmo. Ma <strong class="text-gray-900">non tocca la persona</strong>. Tocca la superficie.
-					</p>
-					<p class="text-gray-600 text-[15px] italic leading-relaxed">
-						L'effetto aspirina: il dolore si attenua per un'ora. Poi <strong class="text-gray-800 not-italic">torna tutto come prima</strong>.
-					</p>
-				</div>
+      <h3 class="steps-heading">Come funziona in 3 tempi:</h3>
+      <div class="steps-grid">
+        <div class="step-item">
+          <div class="step-top">
+            <span class="step-num num-tab">01</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3 2"/>
+            </svg>
+          </div>
+          <p><strong>Misura:</strong> il PDA fotografa profili naturali e adattamenti forzati, senza impressioni a pancia.</p>
+        </div>
 
-				<div class="card-light p-7 md:p-8">
-					<div class="w-10 h-10 rounded-xl bg-red-50 flex items-center justify-center mb-5">
-						<svg class="w-5 h-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-red-500">Il guru che spinge sull'aggressività</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-3">
-						Porta qualche lead, ma <strong class="text-gray-900">brucia le persone</strong>. Quelle stesse persone che dovrebbero essere il tuo asset più importante.
-					</p>
-					<p class="text-gray-600 text-[15px] italic leading-relaxed">
-						Più pressione su persone già esauste <strong class="text-gray-800 not-italic">non produce vendite. Produce dimissioni</strong>.
-					</p>
-				</div>
+        <div class="step-item">
+          <div class="step-top">
+            <span class="step-num num-tab">02</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <p><strong>Ruoli:</strong> confrontiamo i dati con il ruolo reale per eliminare dispersioni e sovrapposizioni.</p>
+        </div>
 
-				<div class="card-light p-7 md:p-8">
-					<div class="w-10 h-10 rounded-xl bg-red-50 flex items-center justify-center mb-5">
-						<svg class="w-5 h-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
-					</div>
-					<h3 class="text-2xl md:text-3xl font-bold mb-3 text-red-500">Il modello accademico da multinazionale</h3>
-					<p class="text-gray-700 text-[15px] leading-relaxed mb-3">
-						Framework sofisticati. <strong class="text-gray-900">Sigle incomprensibili</strong>. Slide bellissime. Ma la tua PMI ha bisogno di qualcosa che funzioni <strong class="text-gray-900">il martedì mattina</strong>.
-					</p>
-					<p class="text-gray-600 text-[15px] italic leading-relaxed">
-						<strong class="text-gray-800 not-italic">Non di una tesi di laurea</strong>.
-					</p>
-				</div>
-			</div>
+        <div class="step-item">
+          <div class="step-top">
+            <span class="step-num num-tab">03</span>
+            <svg class="step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <p><strong>Campo:</strong> affianchiamo la PMI su vendite, deleghe e trattative vere.</p>
+        </div>
+      </div>
 
-			<!-- Problema di fondo -->
-			<div class="max-w-3xl mx-auto text-center p-8 md:p-12 rounded-2xl bg-white border border-gray-200 shadow-lg shadow-sky/5 relative">
-				<div class="absolute -top-4 left-1/2 -translate-x-1/2 px-5 py-1.5 rounded-full bg-sky-50 border border-sky-100">
-					<p class="text-sky text-xs font-heading font-bold tracking-wide uppercase">Il vero punto</p>
-				</div>
-				<p class="text-gray-800 text-lg md:text-xl leading-relaxed font-medium mt-2 mb-4">
-					Quasi tutti intervengono sul processo: nuovo CRM, nuovo corso, nuovo affiancamento. Il problema è che <span class="text-sky font-bold">intervengono al buio</span>.
-				</p>
-				<p class="text-gray-700 text-base leading-relaxed">
-					Non sai con certezza chi dei tuoi venditori è nel ruolo giusto e chi no. Lo intuisci dai numeri, ma i numeri arrivano tardi e non ti dicono il perché. <strong class="text-gray-900">Io misuro le persone prima di toccare qualsiasi processo.</strong> Così quando intervieni, sai su chi e perché. Decidi con un dato, non con una sensazione.
-				</p>
-			</div>
-		</div>
-	</section>
+      <p class="pda-note">Il PDA non è un test psicologico clinico né una pagella: misura comportamenti lavorativi osservabili per far rendere ogni persona al meglio.</p>
+    </div>
+  </section>
 
-	<!-- ═══════════════════════════════════════════
-	     BANNER FOTO TRA SEZIONI
-	     ═══════════════════════════════════════════ -->
-	<section class="relative h-56 md:h-80 overflow-hidden bg-dark">
-		<img src="/img/pusca-0155.webp" alt="Cristiano Pusca durante un intervento" width="1600" height="600" class="w-full h-full object-cover" loading="lazy" decoding="async" />
-		<div class="absolute inset-0 bg-gradient-to-t from-slate/40 to-transparent"></div>
-	</section>
+  <!-- SEZIONE 3: TESTIMONIANZE + LOGHI AZIENDE -->
+  <section class="band-paper" id="casi-studio" aria-labelledby="proof-title">
+    <div class="container">
+      <h2 id="proof-title">Cosa dicono gli imprenditori seguiti.</h2>
 
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 3 — CHI SONO — BIANCO
-	     ═══════════════════════════════════════════ -->
-	<section id="chi-sono" class="py-20 md:py-32 bg-white relative scroll-mt-20">
-		<div class="max-w-6xl mx-auto px-6">
-			<div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
-				<!-- Foto Cristiano -->
-				<div class="flex justify-center">
-					<div class="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden shadow-xl shadow-gray-200/50 ring-4 ring-sky/20 ring-offset-4 ring-offset-white bg-slate">
-						<img src="/img/cristiano-bio.webp" alt="Cristiano Pusca, analista comportamentale" width="1080" height="628" loading="lazy" decoding="async" class="w-full h-full object-cover object-top" />
-					</div>
-				</div>
+      <div class="clients-strip" aria-label="Aziende affiancate">
+        <img src="/logos/bottecchia.svg" alt="Bottecchia" loading="lazy" />
+        <img src="/logos/snaidero.svg" alt="Snaidero" loading="lazy" />
+        <img src="/logos/zoppas.svg" alt="Zoppas" loading="lazy" />
+        <img src="/logos/finint.svg" alt="Finint" loading="lazy" />
+        <img src="/logos/confindustria-ve.png" alt="Confindustria Venezia" loading="lazy" />
+        <img src="/logos/sisma.jpg" alt="Sisma srl" loading="lazy" />
+        <img src="/logos/vetroin.webp" alt="Vetroin srl" loading="lazy" />
+        <img src="/logos/graziella.jpg" alt="Pelletteria Graziella srl" loading="lazy" />
+      </div>
 
-				<!-- Copy -->
-				<div>
-					<p class="text-sky text-sm font-heading font-semibold tracking-wider uppercase mb-4">Chi sono per dirti tutto questo</p>
-					<h2 class="text-3xl md:text-5xl font-medium mb-6">
-						<span class="text-sky">Cristiano</span> Pusca
-					</h2>
-					<p class="text-gray-700 text-lg leading-relaxed mb-4">
-						Sono nel mondo delle vendite <strong class="text-gray-900">dal 1988</strong>. Ho selezionato, formato e gestito una rete di 100 venditori, 14 area manager e 22 depositi, e ho lavorato con <strong class="text-gray-900">oltre 35 aziende manifatturiere del Nord-Est</strong>. So come funziona davvero una rete vendita perché ci sono stato dentro, ai due lati: <strong class="text-gray-900">chi vende e chi la rete la deve far reggere</strong>.
-					</p>
-					<p class="text-gray-700 text-lg leading-relaxed mb-8">
-						Da analista comportamentale certificato PDA (Senior Analyst) oggi faccio una cosa precisa: <strong class="text-gray-900">misuro le persone prima di toccare il processo</strong>.
-					</p>
+      <div class="quotes-editorial">
+        <article class="quote-block quote-featured">
+          <blockquote class="quote-text">«Abbiamo risolto criticità importanti, creato nuove procedure, condiviso file e informazioni con tutto il team. <strong>I collaboratori hanno preso più responsabilità, abbiamo fatto scelte chiare su figure chiave.</strong>»</blockquote>
+          <p class="quote-author">Maurizio S. · Vetroin srl</p>
+        </article>
 
-					<div class="space-y-4 mb-6">
-						<div class="flex items-start gap-3">
-							<div class="w-8 h-8 rounded-lg bg-accent-50 flex items-center justify-center shrink-0 mt-0.5">
-								<svg class="w-4 h-4 text-accent-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
-							</div>
-							<p class="text-gray-700 text-base">CEO e CoFounder di <strong class="text-gray-900">BPDA</strong>, società attiva dal 2012 che si occupa di Assessment, Coaching e Training.</p>
-						</div>
-						<div class="flex items-start gap-3">
-							<div class="w-8 h-8 rounded-lg bg-accent-50 flex items-center justify-center shrink-0 mt-0.5">
-								<svg class="w-4 h-4 text-accent-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
-							</div>
-							<p class="text-gray-700 text-base">Creatore del metodo <strong class="text-gray-900">BEDo</strong>: Being, Doing. Prima chi sei, poi cosa fai.</p>
-						</div>
-						<div class="flex items-start gap-3">
-							<div class="w-8 h-8 rounded-lg bg-accent-50 flex items-center justify-center shrink-0 mt-0.5">
-								<svg class="w-4 h-4 text-accent-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
-							</div>
-							<p class="text-gray-700 text-base">Autore del libro <strong class="text-gray-900">"LA FIDUCIA, conditio sine qua non"</strong>.</p>
-						</div>
-					</div>
+        <article class="quote-block">
+          <blockquote class="quote-text">«<strong>Con Cristiano abbiamo costruito una parte commerciale che prima in azienda non esisteva.</strong> Mi ha aiutato a formare la persona giusta sulle strategie di vendita.»</blockquote>
+          <p class="quote-author">Andrea V. · Sisma srl</p>
+        </article>
 
-					<div class="p-6 rounded-2xl bg-slate border border-gray-200">
-						<p class="text-gray-800 text-base leading-relaxed">
-							Non lavoro sulle aziende. Lavoro sulle persone che le fanno funzionare. Una rete vendita va bene quando ogni venditore è nel ruolo dove rende davvero. Il resto è una conseguenza.
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+        <article class="quote-block">
+          <blockquote class="quote-text">«Cristiano mi ha dato la visione e la forza per affrontare una situazione societaria non più accettabile. <strong>È il filtro giusto tra proprietà e dipendenti.</strong> Adesso lavoriamo sulla responsabilità e sul rispetto dell'organigramma.»</blockquote>
+          <p class="quote-author">Gianluca B. · Pelletteria Graziella srl</p>
+        </article>
+      </div>
 
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 4 — METODO BEDo — SCURO
-	     ═══════════════════════════════════════════ -->
-	<section id="metodo" class="py-20 md:py-32 relative scroll-mt-20 overflow-hidden bg-dark">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-dark-light to-sky-muted/30"></div>
-		<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-sky/[0.04] blur-[120px]"></div>
+      <div class="proof-more" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
+        <a class="link-arrow" href="/casi-studio">Leggi i casi studio &rarr;</a>
+        <a class="prob-micro-link" href="/press#testimonianze">Tutte le testimonianze e la rassegna stampa &rarr;</a>
+      </div>
+    </div>
+  </section>
 
-		<div class="max-w-6xl mx-auto px-6 relative">
-			<div class="text-center mb-6">
-				<div class="section-divider mb-6 mx-auto"></div>
-				<p class="text-sky-light text-sm font-heading font-semibold tracking-wider uppercase mb-3">Human Value First</p>
-				<h2 class="text-3xl md:text-5xl font-medium mb-3 !text-white">
-					Il metodo <span class="text-sky-light">BEDo</span>
-				</h2>
-				<p class="text-gray-200 text-lg max-w-2xl mx-auto">Being, Doing. <strong class="text-white">Prima misuri chi hai</strong>, poi sistemi come vende.</p>
-			</div>
+  <!-- SEZIONE 4: CHI È CRISTIANO + LIBRO + COSA NON FACCIO -->
+  <section class="band-white" id="chi-sono" aria-labelledby="bio-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="bio-title">Prima di fare il consulente, ho sbagliato ruolo sulla mia pelle.</h2>
+      </div>
 
-			<div class="grid md:grid-cols-3 gap-8 mt-14">
-				<!-- Step 1 -->
-				<div class="relative">
-					<div class="card-dark p-7 md:p-8 h-full flex flex-col">
-						<div class="step-number mb-6">1</div>
-						<h3 class="text-2xl md:text-3xl font-bold !text-white mb-2">Misuri chi hai davvero in squadra</h3>
-						<p class="text-sky-light text-sm font-heading font-medium mb-4">Attitudini, motivazioni, dove ognuno rende.</p>
-						<p class="text-gray-200 text-[15px] leading-relaxed mb-4">
-							Ogni venditore viene profilato con un <strong class="text-white">assessment comportamentale validato</strong>. Non un test della personalità da rivista: una misurazione che dice come ragiona, cosa lo spinge, in quale tipo di vendita rende e in quale si spegne. <strong class="text-white">Smetti di immaginare i tuoi commerciali. Inizi a vederli.</strong>
-						</p>
-						<div class="flex items-center gap-2 mt-auto p-3 rounded-xl bg-white border border-gray-200">
-							<svg class="w-4 h-4 text-sky shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" /></svg>
-							<p class="text-gray-700 text-xs font-heading font-medium">Assessment certificati PDA International (Senior Analyst)</p>
-						</div>
-					</div>
-				</div>
+      <div class="stats-bar">
+        <div class="stat-item">
+          <p class="stat-num num-tab">Dal 1988</p>
+          <p class="stat-label">nelle vendite</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-num num-tab">100</p>
+          <p class="stat-label">venditori gestiti</p>
+        </div>
+        <div class="stat-item">
+          <p class="stat-num num-tab">35+</p>
+          <p class="stat-label">PMI affiancate</p>
+        </div>
+      </div>
 
-				<!-- Step 2 -->
-				<div class="relative">
-					<div class="card-dark p-7 md:p-8 h-full flex flex-col">
-						<div class="step-number mb-6">2</div>
-						<h3 class="text-2xl md:text-3xl font-bold !text-white mb-2">Hai un profilo scritto su ogni venditore</h3>
-						<p class="text-sky-light text-sm font-heading font-medium mb-4">Decidi con un dato in mano, non a sensazione.</p>
-						<p class="text-gray-200 text-[15px] leading-relaxed mb-4">
-							Il titolare smette di gestire la rete a impressioni. Su ognuno dei tuoi venditori hai un profilo <strong class="text-white">nero su bianco</strong>: chi va affiancato, chi va spostato di ruolo, chi sta nel posto giusto e va solo lasciato lavorare. Le decisioni che rimandavi da mesi diventano semplici, perché hai il dato che le regge.
-						</p>
-						<div class="flex items-center gap-2 mt-auto p-3 rounded-xl bg-white border border-gray-200">
-							<svg class="w-4 h-4 text-sky shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
-							<p class="text-gray-700 text-xs font-heading font-medium">Coaching valoriale (metodo proprietario)</p>
-						</div>
-					</div>
-				</div>
+      <div class="bio-grid">
+        <div class="bio-media-pair">
+          <img class="bio-portrait" src="/img/cristiano-hero.webp" alt="Ritratto di Cristiano Pusca" loading="lazy" />
+          <a href="/libri" aria-label="Scopri il libro La Fiducia">
+            <img class="book-cover" src="/img/libro-fiducia-cover.webp" alt="Copertina del libro La Fiducia, conditio sine qua non di Cristiano Pusca" loading="lazy" />
+          </a>
+        </div>
 
-				<!-- Step 3 -->
-				<div>
-					<div class="card-dark p-7 md:p-8 h-full flex flex-col !border-accent/20 hover:!border-accent/30">
-						<div class="step-number mb-6 !bg-gradient-to-br !from-accent !to-accent-dark !shadow-accent/25">3</div>
-						<h3 class="text-2xl md:text-3xl font-bold !text-white mb-2">Dal profilo alla struttura che cammina</h3>
-						<p class="text-accent-glow text-sm font-heading font-medium mb-4">La persona giusta nel ruolo giusto.</p>
-						<p class="text-gray-200 text-[15px] leading-relaxed mb-4">
-							Qui sta il lavoro vero, quello che quasi nessuno fa: <strong class="text-white">tradurre i profili in struttura</strong>. Rimettiamo ogni venditore dove rende e <strong class="text-white">ti accompagno sul campo</strong>, sulle trattative vere, finché il modo nuovo non diventa il loro. Ogni due settimane verifichiamo cosa funziona. Quando la struttura regge, <strong class="text-white">torni a fare l'imprenditore, non il primo commerciale</strong>.
-						</p>
-						<div class="flex items-center gap-2 mt-auto p-3 rounded-xl bg-white border border-gray-200">
-							<svg class="w-4 h-4 text-accent-dark shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-							<p class="text-gray-700 text-xs font-heading font-medium">Formazione costruita sul profilo di ogni venditore, non corsi uguali per tutti</p>
-						</div>
-					</div>
-				</div>
-			</div>
+        <div>
+          <div class="bio-copy">
+            <p>Fallii in cinque mesi in Ricerca e Sviluppo; spostato alle vendite, i risultati cambiarono dal primo giorno.</p>
+            <p>Dal 2012 guido <strong>BPDA srl</strong> (Treviso) come consulente aziendale e analista comportamentale certificato.</p>
+            <p>Autore di cinque libri sul lavoro d'impresa, tra cui <em><a href="/libri" style="text-decoration: underline; text-underline-offset: 4px;">La Fiducia, conditio sine qua non</a></em>.</p>
+            <p style="margin-top: 18px;"><a class="link-arrow" href="/chi-sono">Leggi tutta la storia &rarr;</a></p>
+          </div>
 
-		</div>
-	</section>
+          <div class="non-faccio">
+            <h3>Cosa NON faccio:</h3>
+            <ul class="non-list">
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span><strong>Niente corsi motivazionali:</strong> l'entusiasmo del lunedì non sistema un bilancio.</span>
+              </li>
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span><strong>Niente ricette da multinazionale:</strong> niente slide in inglese o pacchetti standard per PMI.</span>
+              </li>
+              <li>
+                <svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="18" y1="6" x2="6" y2="18"/>
+                  <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span><strong>Niente giudizi a sensazione:</strong> ogni scelta parte da dati comportamentali oggettivi.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 4B — SERVIZI — BIANCO
-	     ═══════════════════════════════════════════ -->
-	<section class="py-16 md:py-24 bg-white relative">
-		<div class="max-w-6xl mx-auto px-6">
-			<div class="text-center mb-12">
-				<div class="section-divider mb-6 mx-auto"></div>
-				<h2 class="text-2xl md:text-4xl font-medium">
-					Cosa facciamo, <span class="text-sky">concretamente</span>
-				</h2>
-			</div>
-			<div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
-				<div class="card-light p-6 md:p-7 text-center group">
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mx-auto mb-4">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" /></svg>
-					</div>
-					<h3 class="text-xl md:text-2xl font-bold mb-2">Assumi chi produce davvero</h3>
-					<p class="text-gray-500 text-sm leading-relaxed">Basta turnover e inserimenti sbagliati. Identifichiamo il candidato che performa nel tuo contesto specifico, prima che lo faccia il tuo concorrente.</p>
-				</div>
-				<div class="card-light p-6 md:p-7 text-center group">
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mx-auto mb-4">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0012 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 01-2.031.352 5.988 5.988 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0l2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 01-2.031.352 5.989 5.989 0 01-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971z" /></svg>
-					</div>
-					<h3 class="text-xl md:text-2xl font-bold mb-2">Esci dai conflitti che bloccano</h3>
-					<p class="text-gray-500 text-sm leading-relaxed">Trattative in stallo, soci in disaccordo, clienti difficili. Ti affianchiamo per chiudere negoziazioni complesse proteggendo margini e relazioni.</p>
-				</div>
-				<div class="card-light p-6 md:p-7 text-center group">
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mx-auto mb-4">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" /></svg>
-					</div>
-					<h3 class="text-xl md:text-2xl font-bold mb-2">Ognuno nel ruolo dove rende</h3>
-					<p class="text-gray-500 text-sm leading-relaxed">Smetti di spremere chi non è tagliato per quel cliente. Ognuno fa il pezzo per cui rende davvero, e la rete gira senza che tu stia addosso a tutti.</p>
-				</div>
-				<div class="card-light p-6 md:p-7 text-center group">
-					<div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center mx-auto mb-4">
-						<svg class="w-6 h-6 text-sky" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" /></svg>
-					</div>
-					<h3 class="text-xl md:text-2xl font-bold mb-2">La rete decide senza aspettare te</h3>
-					<p class="text-gray-500 text-sm leading-relaxed">Le decisioni quotidiane smettono di tornare sulla tua scrivania. Meno emergenze da tamponare, più tempo per fare l'imprenditore invece del centralino.</p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 5 — LOGHI — SLATE
-	     ═══════════════════════════════════════════ -->
-	<section class="py-16 md:py-24 bg-dark relative">
-		<div class="max-w-6xl mx-auto px-6">
-			<div class="text-center mb-10">
-				<h2 class="text-2xl md:text-4xl font-medium text-white">
-					<span class="text-sky">35+ aziende del Nord-Est</span>, una scelta in comune:<br />
-					misurare chi hanno in squadra prima di intervenire sulla rete vendita.
-				</h2>
-			</div>
-
-			<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3 md:gap-4">
-				{[
-					/* Manifatturieri Nord-Est più riconoscibili: primo colpo d'occhio del target */
-					{ name: 'Snaidero', logo: 'snaidero.svg' },
-					{ name: 'Zoppas Industries', logo: 'zoppas.svg' },
-					{ name: 'Bottecchia', logo: 'bottecchia.svg' },
-					{ name: 'Sisma', logo: 'sisma.jpg' },
-					{ name: 'Calvi Holding', logo: 'calvi.svg' },
-					{ name: 'General Filter', logo: 'generalfilter.png' },
-					/* Resto del parco clienti */
-					{ name: 'Banca Finint', logo: 'finint.svg' },
-					{ name: 'Confindustria Veneto Est', logo: 'confindustria-ve.png' },
-					{ name: 'Mistral Group', logo: 'mistral.png' },
-					{ name: 'Addviser', logo: 'addviser.png' },
-					{ name: 'CMD Officine', logo: 'cmd.png' },
-					{ name: 'Projetcover', logo: 'projetcover.png' },
-					{ name: 'Gruppo Bettin', logo: 'bettin.png' },
-					{ name: 'GMP Engineering', logo: 'gmp.png' },
-					{ name: 'Essay Group', logo: 'essay.svg' },
-					{ name: 'Bertoldo', logo: 'bertoldo.png' },
-					{ name: 'DRC', logo: 'drc.png' },
-					{ name: 'ASTEL', logo: 'astel.svg' },
-					{ name: 'Pennellificio Pol', logo: 'pol.png' },
-					{ name: 'BAOBAB', logo: 'baobab.svg' },
-					{ name: 'FLEX', logo: 'flex.png' },
-					{ name: 'Dotto Research', logo: 'dottoresearch.svg' },
-					{ name: 'Digital Automations', logo: 'digitalaut.png' },
-					{ name: 'Gregolo', logo: 'gregolo.png' },
-					{ name: 'Hevelop', logo: 'hevelop.svg' },
-					{ name: 'La Cruz', logo: 'lacruz.svg' },
-					{ name: 'Mobility Care', logo: 'mobilitycare.png' },
-					{ name: 'GM Finishing', logo: 'gmfinishing.jpg' },
-					{ name: 'FIAP', logo: 'fiap.jpg' },
-				].map((client) => (
-					<div class="h-20 md:h-24 rounded-xl bg-white/95 flex items-center justify-center p-3 md:p-4 hover:bg-white hover:scale-105 transition-all">
-						<img src={`/logos/${client.logo}`} alt={client.name} loading="lazy" class="max-h-full max-w-full w-auto h-auto object-contain" />
-					</div>
-				))}
-			</div>
-		</div>
-	</section>
-
-
-	<!-- ═══════════════════════════════════════════
-	     SEZIONE 6 — ANTICIPAZIONE PACCHETTI — SLATE
-	     ═══════════════════════════════════════════ -->
-	<section id="pacchetti" class="py-20 md:py-32 bg-slate scroll-mt-20 relative overflow-hidden">
-		<div class="absolute -top-20 right-[10%] w-80 h-80 rounded-full bg-sky/[0.04] blur-[100px]"></div>
-		<div class="max-w-6xl mx-auto px-6 relative">
-			<div class="grid md:grid-cols-[1fr_400px] gap-10 md:gap-14 items-center">
-				<div>
-					<div class="section-divider mb-6"></div>
-					<p class="text-sky text-xs font-heading font-bold tracking-wider uppercase mb-3">Pacchetti</p>
-					<h2 class="text-3xl md:text-5xl font-medium mb-6 text-gray-900">
-						Leggere la Squadra. <span class="text-sky">Prima misuri chi hai, poi decidi chi schieri.</span>
-					</h2>
-					<p class="text-gray-700 text-lg leading-relaxed mb-4 max-w-2xl">
-						Per chi è ancora il primo commerciale della propria azienda, il primo passo è vedere chi ha in squadra con un dato, non con una sensazione. Si parte da <strong class="text-gray-900">Chi Tiene il Gioco</strong> (490 € + IVA): un assessment su di te, una call di novanta minuti e le tre mosse da fare da lunedì sulla tua rete.
-					</p>
-					<p class="text-gray-600 text-base leading-relaxed mb-8 max-w-2xl">
-						Da lì, il percorso completo in tre gradini: misurare la rosa dei venditori, ridisegnare ruoli e zone sui dati, schierare la squadra che regge anche quando non ci sei. Si sale un gradino alla volta.
-					</p>
-
-					<div class="flex flex-col sm:flex-row gap-4">
-						<a href="/pacchetti" class="btn-quiz text-base md:text-lg inline-flex items-center gap-2">
-							Guarda il percorso
-							<svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-						</a>
-						<a href="/chi-tiene-il-gioco" class="inline-flex items-center justify-center text-sky-700 hover:text-sky font-heading font-semibold text-base px-4 py-4 transition-colors">
-							O parti da Chi Tiene il Gioco (490 € + IVA)
-						</a>
-					</div>
-				</div>
-
-				<!-- Foto -->
-				<div class="hidden md:flex justify-center">
-					<div class="rounded-2xl overflow-hidden shadow-xl ring-4 ring-white bg-slate min-h-[20rem]">
-						<img src="/img/pusca-0014.webp" alt="Cristiano Pusca in sessione di lavoro" width="640" height="800" class="w-80 h-auto object-cover" loading="lazy" decoding="async" />
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-	<!-- ═══════════════════════════════════════════
-	     SCANNER RETE VENDITA — SCURO GRADIENT
-	     ═══════════════════════════════════════════ -->
-	<section id="scanner" class="py-20 md:py-32 relative overflow-hidden scroll-mt-20">
-		<div class="absolute inset-0 bg-gradient-to-br from-dark via-sky-muted to-dark"></div>
-		<div class="absolute inset-0 bg-gradient-to-t from-dark/50 to-transparent"></div>
-		<div class="absolute top-10 right-10 w-64 h-64 rounded-full bg-accent/10 blur-[100px]"></div>
-		<div class="absolute bottom-10 left-10 w-96 h-96 rounded-full bg-sky/10 blur-[100px]"></div>
-
-		<div class="max-w-3xl mx-auto px-6 relative text-center">
-			<div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10 flex items-center justify-center">
-				<svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
-					<path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-					<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M9 17h6" />
-				</svg>
-			</div>
-			<p class="text-sky-light text-sm font-heading font-semibold tracking-wider uppercase mb-4">Test gratuito</p>
-			<h2 class="text-3xl md:text-5xl font-medium mb-6 !text-white">
-				Quanto vi costa davvero<br />
-				la vostra rete vendita?
-			</h2>
-			<p class="text-white/80 text-lg leading-relaxed mb-2">
-				<strong class="text-white">10 domande. 3 minuti. Un numero in euro.</strong>
-			</p>
-			<p class="text-white/60 text-base leading-relaxed mb-10">
-				La maggior parte degli imprenditori conosce il fatturato della propria rete vendita. Pochi conoscono il costo reale: turnover, ramp-up lento, venditori nel ruolo sbagliato.
-			</p>
-			<a href="/scanner" class="btn-quiz text-lg inline-flex items-center">
-				Misura la rete vendita
-				<svg class="inline w-5 h-5 ml-2 -mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-			</a>
-		</div>
-	</section>
-
+  <!-- SEZIONE 5: CONTATTI DIRETTI -->
+  <ContattiBand />
 </Layout>

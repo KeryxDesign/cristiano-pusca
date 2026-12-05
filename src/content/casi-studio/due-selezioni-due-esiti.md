@@ -68,8 +68,8 @@ A parità di mercato, i venditori finalmente messi in condizione di vendere hann
 Azienda diversa, problema diverso, stesso strumento. E nessuno dei due era un colosso.
 
 <div class="caso-cta-soft">
-<a class="caso-cta-soft__btn" href="/scanner">Misura la rete vendita &rarr;</a>
-<p>Se nella tua rete c'è un Roberto, il test te lo dice. Dieci domande, tre minuti, un numero in euro: quanto ti costa la rete così com'è.</p>
+<a class="caso-cta-soft__btn" href="/contatti">Parla con Cristiano &rarr;</a>
+<p>Se nella tua azienda stai vivendo una situazione simile, scrivimi o chiamami direttamente: capiamo subito se partire da BEDo + PDA ha senso per la tua squadra.</p>
 </div>
 
 ## Chi ha letto quei due
